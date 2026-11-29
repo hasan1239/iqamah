@@ -147,22 +147,6 @@
       "tvOrientation": "LANDSCAPE"
     },
     {
-      "id": 337697,
-      "uuid": "c139397c-8c58-4b3f-8171-2d66e0d8862f",
-      "title": "Rise up!",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/c139397c-8c58-4b3f-8171-2d66e0d8862f/message/1f1d40ad-68dc-6dba-ab43-06fffcb44a79.png",
-      "video": null,
-      "startDate": null,
-      "endDate": null,
-      "updated": "2026-10-30 02:37",
-      "duration": 30,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "LANDSCAPE"
-    },
-    {
       "id": 340266,
       "uuid": "c139397c-8c58-4b3f-8171-2d66e0d8862f",
       "title": "Community outreach",
@@ -179,15 +163,15 @@
       "tvOrientation": "LANDSCAPE"
     },
     {
-      "id": 342252,
+      "id": 343538,
       "uuid": "c139397c-8c58-4b3f-8171-2d66e0d8862f",
-      "title": "Jummah 20th of November 2026",
+      "title": "The Story Of The Hijrah",
       "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/c139397c-8c58-4b3f-8171-2d66e0d8862f/message/1f1e446e-c3bd-667e-8c7e-0a58a9feac02.png",
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/c139397c-8c58-4b3f-8171-2d66e0d8862f/message/1f1e8e28-85d1-6406-b05d-0a58a9feac02.png",
       "video": null,
       "startDate": null,
       "endDate": null,
-      "updated": "2026-11-19 18:27",
+      "updated": "2026-11-25 15:11",
       "duration": 30,
       "isMobile": true,
       "isDesktop": true,
@@ -215,13 +199,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:01",
-    "11:56",
-    "13:53",
-    "16:13",
-    "17:52"
+    "06:05",
+    "11:57",
+    "13:50",
+    "16:10",
+    "17:50"
   ],
-  "shuruq": "07:40",
+  "shuruq": "07:45",
   "calendar": [
     {
       "1": [

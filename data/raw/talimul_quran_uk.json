@@ -13,7 +13,7 @@
     "10"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": false,
   "duaAfterPrayerEnabled": false,
   "adhanVoice": null,
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "type": "MOSQUE",
   "partner": true,
   "name": "Talimul Quran UK",
@@ -83,7 +85,7 @@
   "announcements": [],
   "events": [],
   "flash": {
-    "content": "The Life of Prophet Muhammad (صلى الله عليه وسلم) – Today after Maghrib Prayer",
+    "content": "Children’s Weekend Classes | Sat & Sun, 10am–12:30pm | Please ask the Imam for an application form.",
     "uuid": "750596a5-90f9-4291-8741-6cd6bcbb5ac6",
     "expire": null,
     "startDate": null,
@@ -101,13 +103,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:45",
-    "11:52",
-    "14:16",
-    "16:06",
-    "17:41"
+    "05:53",
+    "11:53",
+    "14:12",
+    "16:01",
+    "17:37"
   ],
-  "shuruq": "07:27",
+  "shuruq": "07:35",
   "calendar": [
     {
       "1": [
@@ -5403,7 +5405,7 @@
       ],
       "27": [
         "06:45",
-        "12:40",
+        "13:00",
         "14:45",
         "16:03",
         "19:15"

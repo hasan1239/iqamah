@@ -13,7 +13,7 @@
     "9"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": null,
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "type": "MOSQUE",
   "partner": true,
   "name": "Masjid Adam (A.S)",
@@ -95,10 +97,10 @@
     "06:15",
     "12:45",
     "14:45",
-    "16:04",
-    "18:15"
+    "15:59",
+    "19:45"
   ],
-  "shuruq": "07:39",
+  "shuruq": "07:47",
   "calendar": [
     {
       "1": [

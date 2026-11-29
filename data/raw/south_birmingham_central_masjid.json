@@ -13,7 +13,7 @@
     "15"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": null,
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "backgroundUrl": "https://cdn.mawaqit.net/images/backend/background/23.jpg",
   "type": "MOSQUE",
   "partner": true,
@@ -82,54 +84,6 @@
   "otherInfo": "Charity No: 1189170",
   "closed": null,
   "announcements": [
-    {
-      "id": 325162,
-      "uuid": "33c97ff3-0337-410d-8c4b-1f8792046015",
-      "title": "Weekly Tafsir of Surah Yusuf عليه السلام",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/33c97ff3-0337-410d-8c4b-1f8792046015/message/1f1a7d47-595c-6650-a6ed-068d2f79a55f.jpg",
-      "video": null,
-      "startDate": null,
-      "endDate": null,
-      "updated": "2026-09-03 20:17",
-      "duration": 30,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "PORTRAIT"
-    },
-    {
-      "id": 327268,
-      "uuid": "33c97ff3-0337-410d-8c4b-1f8792046015",
-      "title": "Mawlid Gathering",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/33c97ff3-0337-410d-8c4b-1f8792046015/message/1f1af594-ccfc-6572-a7c9-0a72268d02cf.jpg",
-      "video": null,
-      "startDate": "2026-09-19 17:45",
-      "endDate": "2026-09-19 21:00",
-      "updated": "2026-09-13 09:55",
-      "duration": 30,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "PORTRAIT"
-    },
-    {
-      "id": 328208,
-      "uuid": "33c97ff3-0337-410d-8c4b-1f8792046015",
-      "title": "AYYUHAL WALAD OF IMAM AL-GHAZALI",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/33c97ff3-0337-410d-8c4b-1f8792046015/message/1f1b2d80-8a2d-62b8-8b40-0e3d5c78e5b5.jpeg",
-      "video": null,
-      "startDate": null,
-      "endDate": null,
-      "updated": "2026-09-17 20:40",
-      "duration": 30,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "PORTRAIT"
-    },
     {
       "id": 328207,
       "uuid": "33c97ff3-0337-410d-8c4b-1f8792046015",
@@ -179,24 +133,7 @@
       "tvOrientation": "PORTRAIT"
     }
   ],
-  "events": [
-    {
-      "id": 327268,
-      "uuid": "33c97ff3-0337-410d-8c4b-1f8792046015",
-      "title": "Mawlid Gathering",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/33c97ff3-0337-410d-8c4b-1f8792046015/message/1f1af594-ccfc-6572-a7c9-0a72268d02cf.jpg",
-      "video": null,
-      "startDate": "2026-09-19 17:45",
-      "endDate": "2026-09-19 21:00",
-      "updated": "2026-09-13 09:55",
-      "duration": 30,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "PORTRAIT"
-    }
-  ],
+  "events": [],
   "aidPrayerTime": "09:00",
   "aidPrayerTime2": "10:00",
   "aidPrayerTime3": "11:00",
@@ -207,13 +144,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:16",
-    "11:58",
-    "14:18",
-    "16:08",
-    "17:38"
+    "06:23",
+    "12:00",
+    "14:13",
+    "16:03",
+    "17:33"
   ],
-  "shuruq": "07:41",
+  "shuruq": "07:49",
   "calendar": [
     {
       "1": [
@@ -5542,217 +5479,217 @@
         "13:00",
         "14:45",
         "16:00",
-        "19:45"
+        "19:00"
       ],
       "2": [
         "07:00",
         "13:00",
         "14:45",
         "15:59",
-        "19:45"
+        "19:00"
       ],
       "3": [
         "07:00",
         "13:00",
         "14:45",
         "15:58",
-        "19:45"
+        "19:00"
       ],
       "4": [
         "07:00",
         "13:00",
         "14:45",
         "15:58",
-        "19:45"
+        "19:00"
       ],
       "5": [
         "07:00",
         "13:00",
         "14:45",
         "15:57",
-        "19:45"
+        "19:00"
       ],
       "6": [
         "07:00",
         "13:00",
         "14:45",
         "15:57",
-        "18:30"
+        "19:00"
       ],
       "7": [
         "07:00",
         "13:00",
         "14:45",
         "15:57",
-        "18:30"
+        "19:00"
       ],
       "8": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "19:45"
+        "19:00"
       ],
       "9": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "19:45"
+        "19:00"
       ],
       "10": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "19:45"
+        "19:00"
       ],
       "11": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "19:45"
+        "19:00"
       ],
       "12": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "19:45"
+        "19:00"
       ],
       "13": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "18:30"
+        "19:00"
       ],
       "14": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "18:30"
+        "19:00"
       ],
       "15": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "19:45"
+        "19:00"
       ],
       "16": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "19:45"
+        "19:00"
       ],
       "17": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "19:45"
+        "19:00"
       ],
       "18": [
         "07:00",
         "13:00",
         "14:45",
         "15:56",
-        "19:45"
+        "19:00"
       ],
       "19": [
         "07:00",
         "13:00",
         "14:45",
         "15:57",
-        "19:45"
+        "19:00"
       ],
       "20": [
         "07:00",
         "13:00",
         "14:45",
         "15:57",
-        "18:30"
+        "19:00"
       ],
       "21": [
         "07:00",
         "13:00",
         "14:45",
         "15:57",
-        "18:30"
+        "19:00"
       ],
       "22": [
         "07:00",
         "13:00",
         "14:45",
         "15:58",
-        "19:45"
+        "19:00"
       ],
       "23": [
         "07:00",
         "13:00",
         "14:45",
         "15:59",
-        "19:45"
+        "19:00"
       ],
       "24": [
         "07:00",
         "13:00",
         "14:45",
         "16:00",
-        "19:45"
+        "19:00"
       ],
       "25": [
         "07:00",
         "13:00",
         "14:45",
         "16:00",
-        "19:45"
+        "19:00"
       ],
       "26": [
         "07:00",
         "13:00",
         "14:45",
         "16:01",
-        "19:45"
+        "19:00"
       ],
       "27": [
         "07:00",
         "13:00",
         "14:45",
         "16:02",
-        "18:30"
+        "19:00"
       ],
       "28": [
         "07:00",
         "13:00",
         "14:45",
         "16:03",
-        "18:30"
+        "19:00"
       ],
       "29": [
         "07:00",
         "13:00",
         "14:45",
         "16:04",
-        "19:45"
+        "19:00"
       ],
       "30": [
         "07:00",
         "13:00",
         "14:45",
         "16:05",
-        "19:45"
+        "19:00"
       ],
       "31": [
         "07:00",
         "13:00",
         "14:45",
         "16:06",
-        "19:45"
+        "19:00"
       ]
     }
   ]

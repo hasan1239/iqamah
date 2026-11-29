@@ -13,7 +13,7 @@
     "9"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": "hayya-ala-assalat",
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "type": "MOSQUE",
   "partner": true,
   "name": "ZAYTUNA MASJID مسجد الزيتونة",
@@ -82,22 +84,6 @@
   "closed": null,
   "announcements": [
     {
-      "id": 235144,
-      "uuid": "2c9cc925-0fac-47d2-a5aa-678a8bcc873f",
-      "title": "FOOD PARCELS FOR PEOPLE IN NEED",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/2c9cc925-0fac-47d2-a5aa-678a8bcc873f/message/1f0b291c-3297-683c-94ef-0a58a9feac02.jpeg",
-      "video": null,
-      "startDate": null,
-      "endDate": null,
-      "updated": "2025-10-26 17:32",
-      "duration": 20,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "PORTRAIT"
-    },
-    {
       "id": 322904,
       "uuid": "2c9cc925-0fac-47d2-a5aa-678a8bcc873f",
       "title": "Quran Classes",
@@ -106,7 +92,7 @@
       "video": null,
       "startDate": null,
       "endDate": null,
-      "updated": "2026-08-22 20:08",
+      "updated": "2026-11-27 14:00",
       "duration": 30,
       "isMobile": true,
       "isDesktop": true,
@@ -114,16 +100,16 @@
       "tvOrientation": "PORTRAIT"
     },
     {
-      "id": 324038,
+      "id": 344054,
       "uuid": "2c9cc925-0fac-47d2-a5aa-678a8bcc873f",
-      "title": "Boys Fun Day",
+      "title": "October Income and Expenditure Summary",
       "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/2c9cc925-0fac-47d2-a5aa-678a8bcc873f/message/1f1a32b1-3154-6166-85a1-0a58957df863.jpeg",
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/2c9cc925-0fac-47d2-a5aa-678a8bcc873f/message/1f1ea542-280b-6bc4-bd9e-0effd7c263e9.jfif",
       "video": null,
       "startDate": null,
       "endDate": null,
-      "updated": "2026-08-28 21:54",
-      "duration": 30,
+      "updated": "2026-11-27 14:06",
+      "duration": 60,
       "isMobile": true,
       "isDesktop": true,
       "isAnnouncementScreen": false,
@@ -131,15 +117,6 @@
     }
   ],
   "events": [],
-  "flash": {
-    "content": "السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ EID PRAYERS WILL BE: 07:30 ARABIC 08:30 ENGLISH 09:30 English",
-    "uuid": "2c9cc925-0fac-47d2-a5aa-678a8bcc873f",
-    "expire": 1779926400,
-    "startDate": null,
-    "endDate": "2026-05-28",
-    "color": "#587A56",
-    "orientation": "ltr"
-  },
   "aidPrayerTime": "07:30",
   "aidPrayerTime2": "08:30",
   "aidPrayerTime3": "09:30",
@@ -150,13 +127,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:12",
-    "11:59",
-    "14:18",
-    "16:05",
-    "17:43"
+    "06:19",
+    "12:00",
+    "14:13",
+    "16:00",
+    "17:39"
   ],
-  "shuruq": "07:42",
+  "shuruq": "07:50",
   "calendar": [
     {
       "1": [

@@ -86,20 +86,20 @@
   "aidPrayerTime": "07:00",
   "aidPrayerTime2": "08:00",
   "aidPrayerTime3": null,
-  "jumua": "12:00",
+  "jumua": "13:00",
   "jumua2": null,
   "jumua3": null,
   "jumuaAsDuhr": false,
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:13",
-    "12:05",
-    "14:28",
-    "16:16",
-    "17:46"
+    "06:19",
+    "12:06",
+    "14:25",
+    "16:12",
+    "17:42"
   ],
-  "shuruq": "07:43",
+  "shuruq": "07:49",
   "calendar": [
     {
       "1": [

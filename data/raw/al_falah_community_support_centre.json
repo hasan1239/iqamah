@@ -147,22 +147,6 @@
       "tvOrientation": "PORTRAIT"
     },
     {
-      "id": 335393,
-      "uuid": "59caad85-e706-4810-9804-92f6a6f71742",
-      "title": "HELP us purchase our mosque",
-      "content": "Dear brothers,£ 10,100 has been collected in cash and £ 5300 via bank transfer.\nWe urge you to contribute to purchase of this mosque. May God reward you.\nLast update Friday 20/11/2026 at  13:30",
-      "image": null,
-      "video": null,
-      "startDate": null,
-      "endDate": null,
-      "updated": "2026-11-21 13:17",
-      "duration": 40,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "LANDSCAPE"
-    },
-    {
       "id": 335395,
       "uuid": "59caad85-e706-4810-9804-92f6a6f71742",
       "title": "WEEKLY TAFSIR LESSON",
@@ -199,13 +183,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:08",
-    "11:58",
-    "13:46",
-    "16:05",
-    "17:38"
+    "06:15",
+    "11:59",
+    "13:43",
+    "16:03",
+    "17:36"
   ],
-  "shuruq": "07:34",
+  "shuruq": "07:40",
   "calendar": [
     {
       "1": [

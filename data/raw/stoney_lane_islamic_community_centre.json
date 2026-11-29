@@ -13,7 +13,7 @@
     "10"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": null,
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "backgroundUrl": "https://cdn.mawaqit.net/images/backend/background/11.jpg",
   "type": "MOSQUE",
   "partner": true,
@@ -93,13 +95,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:01",
-    "11:59",
-    "14:18",
-    "16:05",
-    "17:35"
+    "06:10",
+    "12:00",
+    "14:12",
+    "15:58",
+    "17:29"
   ],
-  "shuruq": "07:42",
+  "shuruq": "07:53",
   "calendar": [
     {
       "1": [
@@ -5424,21 +5426,21 @@
     },
     {
       "1": [
-        "07:15",
+        "07:00",
         "13:00",
         "14:45",
         "16:02",
         "18:30"
       ],
       "2": [
-        "07:15",
+        "07:00",
         "13:00",
         "14:45",
         "16:01",
         "18:30"
       ],
       "3": [
-        "07:15",
+        "07:00",
         "13:00",
         "14:45",
         "16:01",
@@ -5501,42 +5503,42 @@
         "18:30"
       ],
       "12": [
-        "07:30",
+        "07:15",
         "13:00",
         "14:45",
         "15:58",
         "18:30"
       ],
       "13": [
-        "07:30",
+        "07:15",
         "13:00",
         "14:45",
         "15:58",
         "18:30"
       ],
       "14": [
-        "07:30",
+        "07:15",
         "13:00",
         "14:45",
         "15:58",
         "18:30"
       ],
       "15": [
-        "07:30",
+        "07:15",
         "13:00",
         "14:45",
         "15:59",
         "18:30"
       ],
       "16": [
-        "07:30",
+        "07:15",
         "13:00",
         "14:45",
         "15:59",
         "18:30"
       ],
       "17": [
-        "07:30",
+        "07:15",
         "13:00",
         "14:45",
         "15:59",

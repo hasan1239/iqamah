@@ -131,22 +131,6 @@
       "tvOrientation": "PORTRAIT"
     },
     {
-      "id": 285812,
-      "uuid": "6d2ac9b8-dd3b-4288-94ce-127c8d1c0a66",
-      "title": "Tafseer Of the Quran AKA Dars E Quran",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/6d2ac9b8-dd3b-4288-94ce-127c8d1c0a66/message/1f12d201-b2cf-6032-b174-0a58a9feac02.jpeg",
-      "video": null,
-      "startDate": null,
-      "endDate": null,
-      "updated": "2026-03-31 16:38",
-      "duration": 30,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "PORTRAIT"
-    },
-    {
       "id": 321468,
       "uuid": "6d2ac9b8-dd3b-4288-94ce-127c8d1c0a66",
       "title": "Adult Islamic studies",
@@ -163,15 +147,15 @@
       "tvOrientation": "PORTRAIT"
     },
     {
-      "id": 336422,
+      "id": 343442,
       "uuid": "6d2ac9b8-dd3b-4288-94ce-127c8d1c0a66",
-      "title": "Holiday programme",
+      "title": "Dars E Quran",
       "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/6d2ac9b8-dd3b-4288-94ce-127c8d1c0a66/message/1f1cfcce-a7b0-6b68-9c89-0a58a9feac02.jpeg",
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/6d2ac9b8-dd3b-4288-94ce-127c8d1c0a66/message/1f1e8b72-3ebd-6ce4-a86a-0affd826a13f.jpeg",
       "video": null,
       "startDate": null,
       "endDate": null,
-      "updated": "2026-10-24 17:04",
+      "updated": "2026-11-25 10:01",
       "duration": 30,
       "isMobile": true,
       "isDesktop": true,
@@ -190,13 +174,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:03",
-    "12:04",
-    "14:29",
-    "16:18",
-    "17:50"
+    "06:07",
+    "12:05",
+    "14:26",
+    "16:15",
+    "17:48"
   ],
-  "shuruq": "07:42",
+  "shuruq": "07:47",
   "calendar": [
     {
       "1": [

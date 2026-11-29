@@ -24,8 +24,8 @@
     "source_url": "https://mawaqit.net/en/m/hillside-mosque-london-nw10-8li-united-kingdom"
   },
   "quality": {
-    "status": "warnings",
-    "checked_at": "2026-11-22",
+    "status": "needs_review",
+    "checked_at": "2026-11-29",
     "row_count": 365,
     "warnings": [
       "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -40,7 +40,7 @@
       },
       {
         "type": "sun_times_unsafe",
-        "severity": "medium",
+        "severity": "high",
         "count": 31,
         "first_date": "2026-12-01",
         "last_date": "2026-12-31",
@@ -111,7 +111,7 @@
           -717,
           -717
         ],
-        "action_taken": "none (per-day notice on the masjid page)",
+        "action_taken": "none",
         "fix": "Sunrise/Maghrib are typically -717 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
       }
     ]

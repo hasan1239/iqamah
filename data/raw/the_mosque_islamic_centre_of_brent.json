@@ -13,7 +13,7 @@
     "8"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": "hayya-ala-assalat",
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "backgroundUrl": "https://cdn.mawaqit.net/images/backend/mosque/7e60536c-cf81-4b7b-bccb-3093aec77bfe/mosque/1f10116a-bd20-6900-b0a5-0a240e301c57.webp",
   "type": "MOSQUE",
   "partner": true,
@@ -131,15 +133,31 @@
       "tvOrientation": "LANDSCAPE"
     },
     {
-      "id": 342115,
+      "id": 343513,
       "uuid": "7e60536c-cf81-4b7b-bccb-3093aec77bfe",
-      "title": "Friday Collection",
+      "title": "Community Health",
       "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/7e60536c-cf81-4b7b-bccb-3093aec77bfe/message/1f1e43bc-ac40-69f4-9927-0a58a9feac02.png",
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/7e60536c-cf81-4b7b-bccb-3093aec77bfe/message/1f1e8df1-74f4-6dfe-970f-0affd826a13f.png",
       "video": null,
       "startDate": null,
       "endDate": null,
-      "updated": "2026-11-19 17:08",
+      "updated": "2026-11-25 14:47",
+      "duration": 30,
+      "isMobile": true,
+      "isDesktop": true,
+      "isAnnouncementScreen": false,
+      "tvOrientation": "LANDSCAPE"
+    },
+    {
+      "id": 343617,
+      "uuid": "7e60536c-cf81-4b7b-bccb-3093aec77bfe",
+      "title": "Friday Collection",
+      "content": null,
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/7e60536c-cf81-4b7b-bccb-3093aec77bfe/message/1f1e915e-e814-6396-ba7c-0affd826a13f.jpeg",
+      "video": null,
+      "startDate": null,
+      "endDate": null,
+      "updated": "2026-11-25 21:19",
       "duration": 30,
       "isMobile": true,
       "isDesktop": true,
@@ -167,13 +185,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:45",
-    "11:52",
-    "14:16",
-    "16:06",
-    "17:41"
+    "05:53",
+    "11:53",
+    "14:12",
+    "16:01",
+    "17:37"
   ],
-  "shuruq": "07:27",
+  "shuruq": "07:35",
   "calendar": [
     {
       "1": [

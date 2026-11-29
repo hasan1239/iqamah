@@ -13,7 +13,7 @@
     "10"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": "hayya-ala-assalat",
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "backgroundUrl": "https://cdn.mawaqit.net/images/backend/background/25.jpg",
   "type": "MOSQUE",
   "partner": true,
@@ -87,11 +89,11 @@
       "uuid": "2dd6dbea-0049-4bad-90a9-cbc558799d65",
       "title": "Raised funds",
       "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/2dd6dbea-0049-4bad-90a9-cbc558799d65/message/1f1df724-8df6-6f5a-a50b-0a58a9feac02.png",
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/2dd6dbea-0049-4bad-90a9-cbc558799d65/message/1f1ea755-af96-6f70-bb40-0a58a9feac02.png",
       "video": null,
       "startDate": null,
       "endDate": null,
-      "updated": "2026-11-13 14:55",
+      "updated": "2026-11-27 15:15",
       "duration": 30,
       "isMobile": false,
       "isDesktop": true,
@@ -110,13 +112,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:45",
-    "11:52",
-    "14:16",
-    "16:06",
-    "17:41"
+    "05:53",
+    "11:53",
+    "14:12",
+    "16:01",
+    "17:37"
   ],
-  "shuruq": "07:28",
+  "shuruq": "07:35",
   "calendar": [
     {
       "1": [
