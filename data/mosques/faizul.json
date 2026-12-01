@@ -6,14 +6,14 @@
   "lat": 52.5106,
   "lon": -1.8912,
   "phone": "07812372352",
-  "month": "November 2026",
-  "islamic_month": "Jumada al-Ula / al-Aakhirah 1448 A.H",
-  "jummah_times": "1:15pm",
+  "month": "December 2026",
+  "islamic_month": "Jumada al-Aakhirah - Rajab 1448 A.H",
+  "jummah_times": "1:15PM",
   "eid_salah": "1st Jamaat 7:00am, 2nd Jamaat 8:30am, 3rd Jamaat 10am",
   "sadaqatul_fitr": "Minimum £6.00 for adults & children",
   "radio_frequency": "454 7000",
   "is_stale": false,
-  "notes": "Zohr Jama'at: 1:00pm daily (non-Friday). Jumuah Jama'at: 1:15pm. Sat & Sun Esha Jamaat will be at 6:30pm. Jumua'h Bayaan starts half an hour before Khutbah. Jamaat times are subject to change, please refer to Masjid notice board for changes.",
+  "notes": "Zohr Jama'at: 1:00PM daily (non-Friday). Jumuah Jama'at: 1:15PM. Sat & Sun Esha Jamaat will be at 6:00pm. Jamaat times are subject to change, please refer to Masjid notice board for changes. Jumuah Bayaan starts half an hour before Khutbah. On Sunday after Zuhr salah Dars-e-Quraan will take place in Urdu.",
   "source_image": "sources/faizul.jpg",
   "approved": true,
   "provider": {
@@ -22,5 +22,6 @@
       "source_image": "sources/faizul.jpg"
     },
     "source_url": "/data/sources/faizul.jpg"
-  }
+  },
+  "pending_update": true
 }
