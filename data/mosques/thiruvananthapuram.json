@@ -1,0 +1,24 @@
+{
+  "display_name": "Thiruvananthapuram",
+  "slug": "thiruvananthapuram",
+  "csv": "thiruvananthapuram.csv",
+  "address": "",
+  "phone": "",
+  "month": "",
+  "islamic_month": "",
+  "jummah_times": "",
+  "eid_salah": "",
+  "sadaqatul_fitr": "",
+  "radio_frequency": "",
+  "approved": false,
+  "is_stale": false,
+  "notes": "This appears to be a prayer times timetable for Thiruvananthapuram. No month/year, mosque name, address, or jama'at times are specified. Columns are: Date range, Subh (Fajr), Udayam (Sunrise), Zuhr, Asr, Maghrib, Isha.",
+  "source_image": "sources/thiruvananthapuram.jpg",
+  "provider": {
+    "type": "image",
+    "ref": {
+      "source_image": "sources/thiruvananthapuram.jpg"
+    },
+    "source_url": "/data/sources/thiruvananthapuram.jpg"
+  }
+}

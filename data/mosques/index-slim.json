@@ -3087,6 +3087,18 @@
     }
   },
   {
+    "slug": "thiruvananthapuram",
+    "display_name": "Thiruvananthapuram",
+    "address": "",
+    "csv": "thiruvananthapuram.csv",
+    "approved": false,
+    "eid_salah": "",
+    "jummah_times": "",
+    "provider": {
+      "type": "image"
+    }
+  },
+  {
     "slug": "ukim_alum_rock",
     "display_name": "UKIM Alum Rock Islamic Centre",
     "address": "2-8 Ludlow Road, Birmingham, B8 3BY",
