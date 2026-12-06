@@ -13,7 +13,7 @@
     "9"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": null,
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "type": "MOSQUE",
   "partner": true,
   "name": "Masjid e Bilaal - NOTTINGHAM",
@@ -92,13 +94,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:01",
-    "11:57",
-    "14:09",
-    "15:57",
-    "17:38"
+    "06:09",
+    "11:59",
+    "14:04",
+    "15:52",
+    "17:34"
   ],
-  "shuruq": "07:45",
+  "shuruq": "07:54",
   "calendar": [
     {
       "1": [

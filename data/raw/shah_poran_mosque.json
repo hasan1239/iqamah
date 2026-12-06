@@ -13,7 +13,7 @@
     "60"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": null,
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "backgroundUrl": "https://cdn.mawaqit.net/images/backend/background/19.jpg",
   "type": "MOSQUE",
   "partner": true,
@@ -93,13 +95,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:10",
-    "12:06",
-    "14:26",
-    "16:13",
-    "17:48"
+    "06:14",
+    "12:07",
+    "14:23",
+    "16:10",
+    "17:46"
   ],
-  "shuruq": "07:47",
+  "shuruq": "07:51",
   "calendar": [
     {
       "1": [

@@ -26,7 +26,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -70,7 +70,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "My-Masjid has no Suhoor field — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end a few minutes earlier.",
@@ -130,11 +130,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Fajr jamaat is at or after sunrise on 90 days (2026-05-05 to 2026-08-02). Indicates a data error — Fajr jamaat must always be before sunrise."
+        "Fajr jamaat is at or after sunrise on 218 days (2026-02-27 to 2026-10-30). Indicates a data error — Fajr jamaat must always be before sunrise."
       ],
       "issues": [
         {
@@ -146,10 +146,77 @@
         {
           "type": "fajr_after_sunrise",
           "severity": "high",
-          "count": 90,
-          "first_date": "2026-05-05",
-          "last_date": "2026-08-02",
+          "count": 218,
+          "first_date": "2026-02-27",
+          "last_date": "2026-10-30",
           "affected_dates": [
+            "2026-02-27",
+            "2026-02-28",
+            "2026-03-01",
+            "2026-03-02",
+            "2026-03-03",
+            "2026-03-04",
+            "2026-03-05",
+            "2026-03-06",
+            "2026-03-07",
+            "2026-03-08",
+            "2026-03-09",
+            "2026-03-10",
+            "2026-03-11",
+            "2026-03-12",
+            "2026-03-13",
+            "2026-03-14",
+            "2026-03-15",
+            "2026-03-16",
+            "2026-03-17",
+            "2026-03-18",
+            "2026-03-19",
+            "2026-03-20",
+            "2026-03-21",
+            "2026-03-22",
+            "2026-03-23",
+            "2026-03-24",
+            "2026-03-25",
+            "2026-03-26",
+            "2026-03-27",
+            "2026-03-28",
+            "2026-03-29",
+            "2026-03-30",
+            "2026-03-31",
+            "2026-04-01",
+            "2026-04-02",
+            "2026-04-03",
+            "2026-04-04",
+            "2026-04-05",
+            "2026-04-06",
+            "2026-04-07",
+            "2026-04-08",
+            "2026-04-09",
+            "2026-04-10",
+            "2026-04-11",
+            "2026-04-12",
+            "2026-04-13",
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-16",
+            "2026-04-17",
+            "2026-04-18",
+            "2026-04-19",
+            "2026-04-20",
+            "2026-04-21",
+            "2026-04-22",
+            "2026-04-23",
+            "2026-04-24",
+            "2026-04-25",
+            "2026-04-26",
+            "2026-04-27",
+            "2026-04-28",
+            "2026-04-29",
+            "2026-04-30",
+            "2026-05-01",
+            "2026-05-02",
+            "2026-05-03",
+            "2026-05-04",
             "2026-05-05",
             "2026-05-06",
             "2026-05-07",
@@ -239,7 +306,68 @@
             "2026-07-30",
             "2026-07-31",
             "2026-08-01",
-            "2026-08-02"
+            "2026-08-02",
+            "2026-08-03",
+            "2026-08-04",
+            "2026-08-05",
+            "2026-08-06",
+            "2026-08-07",
+            "2026-08-08",
+            "2026-08-09",
+            "2026-08-10",
+            "2026-08-11",
+            "2026-08-12",
+            "2026-08-13",
+            "2026-08-14",
+            "2026-08-15",
+            "2026-08-16",
+            "2026-08-17",
+            "2026-08-18",
+            "2026-08-19",
+            "2026-08-20",
+            "2026-08-21",
+            "2026-08-22",
+            "2026-08-23",
+            "2026-08-24",
+            "2026-08-25",
+            "2026-08-26",
+            "2026-08-27",
+            "2026-08-28",
+            "2026-08-29",
+            "2026-08-30",
+            "2026-08-31",
+            "2026-09-01",
+            "2026-09-02",
+            "2026-09-03",
+            "2026-09-04",
+            "2026-09-05",
+            "2026-09-06",
+            "2026-09-07",
+            "2026-09-08",
+            "2026-09-09",
+            "2026-09-10",
+            "2026-09-11",
+            "2026-09-12",
+            "2026-09-13",
+            "2026-09-14",
+            "2026-09-15",
+            "2026-09-16",
+            "2026-09-17",
+            "2026-09-18",
+            "2026-09-19",
+            "2026-09-20",
+            "2026-09-21",
+            "2026-09-22",
+            "2026-09-23",
+            "2026-09-24",
+            "2026-09-25",
+            "2026-09-26",
+            "2026-10-25",
+            "2026-10-26",
+            "2026-10-27",
+            "2026-10-28",
+            "2026-10-29",
+            "2026-10-30"
           ],
           "action_taken": "none",
           "fix": "Investigate — likely a Mawaqit data bug for this masjid"
@@ -275,11 +403,11 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Fajr jamaat is at or after sunrise on 212 days (2026-03-14 to 2026-10-11). Indicates a data error — Fajr jamaat must always be before sunrise."
+        "Fajr jamaat is at or after sunrise on 227 days (2026-03-07 to 2026-10-19). Indicates a data error — Fajr jamaat must always be before sunrise."
       ],
       "issues": [
         {
@@ -291,10 +419,17 @@
         {
           "type": "fajr_after_sunrise",
           "severity": "high",
-          "count": 212,
-          "first_date": "2026-03-14",
-          "last_date": "2026-10-11",
+          "count": 227,
+          "first_date": "2026-03-07",
+          "last_date": "2026-10-19",
           "affected_dates": [
+            "2026-03-07",
+            "2026-03-08",
+            "2026-03-09",
+            "2026-03-10",
+            "2026-03-11",
+            "2026-03-12",
+            "2026-03-13",
             "2026-03-14",
             "2026-03-15",
             "2026-03-16",
@@ -506,7 +641,15 @@
             "2026-10-08",
             "2026-10-09",
             "2026-10-10",
-            "2026-10-11"
+            "2026-10-11",
+            "2026-10-12",
+            "2026-10-13",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-10-18",
+            "2026-10-19"
           ],
           "action_taken": "none",
           "fix": "Investigate — likely a Mawaqit data bug for this masjid",
@@ -572,7 +715,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -615,7 +758,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -678,7 +821,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -742,7 +885,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -785,7 +928,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -828,7 +971,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -1109,7 +1252,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1154,7 +1297,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1197,7 +1340,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1240,7 +1383,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1283,7 +1426,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1326,7 +1469,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1369,7 +1512,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1412,11 +1555,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Fajr jamaat is at or after sunrise on 207 days (2026-03-16 to 2026-10-08). Indicates a data error — Fajr jamaat must always be before sunrise."
+        "Fajr jamaat is at or after sunrise on 217 days (2026-03-12 to 2026-10-14). Indicates a data error — Fajr jamaat must always be before sunrise."
       ],
       "issues": [
         {
@@ -1428,10 +1571,14 @@
         {
           "type": "fajr_after_sunrise",
           "severity": "high",
-          "count": 207,
-          "first_date": "2026-03-16",
-          "last_date": "2026-10-08",
+          "count": 217,
+          "first_date": "2026-03-12",
+          "last_date": "2026-10-14",
           "affected_dates": [
+            "2026-03-12",
+            "2026-03-13",
+            "2026-03-14",
+            "2026-03-15",
             "2026-03-16",
             "2026-03-17",
             "2026-03-18",
@@ -1638,7 +1785,13 @@
             "2026-10-05",
             "2026-10-06",
             "2026-10-07",
-            "2026-10-08"
+            "2026-10-08",
+            "2026-10-09",
+            "2026-10-10",
+            "2026-10-11",
+            "2026-10-12",
+            "2026-10-13",
+            "2026-10-14"
           ],
           "action_taken": "none",
           "fix": "Investigate — likely a Mawaqit data bug for this masjid"
@@ -1674,7 +1827,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1717,7 +1870,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -2062,7 +2215,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -2105,7 +2258,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 75 days (2026-05-17 to 2026-07-31). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -2318,8 +2471,8 @@
     "suppress_times": [],
     "quality": {
       "status": "ok",
-      "checked_at": "2026-12-04",
-      "row_count": 200,
+      "checked_at": "2026-12-06",
+      "row_count": 202,
       "warnings": [],
       "issues": []
     },
@@ -2387,7 +2540,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -2446,7 +2599,7 @@
     },
     "quality": {
       "status": "ok",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [],
       "issues": []
@@ -2481,7 +2634,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "My-Masjid has no Suhoor field — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end a few minutes earlier."
@@ -2562,7 +2715,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -2605,11 +2758,11 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Fajr jamaat is at or after sunrise on 212 days (2026-03-14 to 2026-10-11). Indicates a data error — Fajr jamaat must always be before sunrise."
+        "Fajr jamaat is at or after sunrise on 228 days (2026-03-07 to 2026-10-20). Indicates a data error — Fajr jamaat must always be before sunrise."
       ],
       "issues": [
         {
@@ -2621,10 +2774,17 @@
         {
           "type": "fajr_after_sunrise",
           "severity": "high",
-          "count": 212,
-          "first_date": "2026-03-14",
-          "last_date": "2026-10-11",
+          "count": 228,
+          "first_date": "2026-03-07",
+          "last_date": "2026-10-20",
           "affected_dates": [
+            "2026-03-07",
+            "2026-03-08",
+            "2026-03-09",
+            "2026-03-10",
+            "2026-03-11",
+            "2026-03-12",
+            "2026-03-13",
             "2026-03-14",
             "2026-03-15",
             "2026-03-16",
@@ -2836,7 +2996,16 @@
             "2026-10-08",
             "2026-10-09",
             "2026-10-10",
-            "2026-10-11"
+            "2026-10-11",
+            "2026-10-12",
+            "2026-10-13",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-10-18",
+            "2026-10-19",
+            "2026-10-20"
           ],
           "action_taken": "none",
           "fix": "Investigate — likely a Mawaqit data bug for this masjid",
@@ -2875,7 +3044,7 @@
     },
     "quality": {
       "status": "ok",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [],
       "issues": []
@@ -2909,7 +3078,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 72 days (2026-05-17 to 2026-07-31). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -3279,7 +3448,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -3322,7 +3491,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -3365,7 +3534,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -3427,7 +3596,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -3470,7 +3639,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -3513,7 +3682,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -3795,7 +3964,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -3838,7 +4007,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -3881,7 +4050,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -3924,7 +4093,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -3983,7 +4152,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -4027,8 +4196,8 @@
     "suppress_times": [],
     "quality": {
       "status": "ok",
-      "checked_at": "2026-12-04",
-      "row_count": 200,
+      "checked_at": "2026-12-06",
+      "row_count": 202,
       "warnings": [],
       "issues": []
     },
@@ -4100,7 +4269,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -4143,7 +4312,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -4186,7 +4355,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -4366,7 +4535,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -4648,7 +4817,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -4691,7 +4860,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -4810,7 +4979,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -5095,11 +5264,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically +16 min from the sun on 27 upcoming days (2026-12-05 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +16 min from the sun on 26 upcoming days (2026-12-06 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -5111,12 +5280,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 27,
-          "first_date": "2026-12-05",
+          "count": 26,
+          "first_date": "2026-12-06",
           "last_date": "2026-12-31",
           "typical_offset_min": 16,
           "affected_dates": [
-            "2026-12-05",
             "2026-12-06",
             "2026-12-07",
             "2026-12-08",
@@ -5145,7 +5313,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            15,
             16,
             16,
             16,
@@ -5155,18 +5322,18 @@
             16,
             16,
             16,
-            15,
-            15,
-            16,
-            16,
-            15,
             16,
             16,
             16,
-            15,
             16,
             16,
-            15,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
             16,
             16,
             16,
@@ -5207,7 +5374,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -5250,7 +5417,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -5330,7 +5497,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -5673,7 +5840,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -5742,7 +5909,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -6047,7 +6214,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6090,7 +6257,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6169,8 +6336,8 @@
     "suppress_times": [],
     "quality": {
       "status": "ok",
-      "checked_at": "2026-12-04",
-      "row_count": 200,
+      "checked_at": "2026-12-06",
+      "row_count": 202,
       "warnings": [],
       "issues": []
     },
@@ -6258,12 +6425,11 @@
       "source_url": "https://mawaqit.net/en/m/hillside-mosque-london-nw10-8li-united-kingdom"
     },
     "quality": {
-      "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "status": "warnings",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically -717 min from the sun on 27 upcoming days (2026-12-05 to 2026-12-31)."
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
       ],
       "issues": [
         {
@@ -6271,74 +6437,6 @@
           "severity": "medium",
           "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
           "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        },
-        {
-          "type": "sun_times_unsafe",
-          "severity": "high",
-          "count": 27,
-          "first_date": "2026-12-05",
-          "last_date": "2026-12-31",
-          "typical_offset_min": -717,
-          "affected_dates": [
-            "2026-12-05",
-            "2026-12-06",
-            "2026-12-07",
-            "2026-12-08",
-            "2026-12-09",
-            "2026-12-10",
-            "2026-12-11",
-            "2026-12-12",
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15",
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23",
-            "2026-12-24",
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30",
-            "2026-12-31"
-          ],
-          "affected_offsets": [
-            -717,
-            -717,
-            -718,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -718,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -717,
-            -718,
-            -717,
-            -717,
-            -717,
-            -717
-          ],
-          "action_taken": "none",
-          "fix": "Sunrise/Maghrib are typically -717 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
         }
       ]
     },
@@ -6371,7 +6469,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6414,7 +6512,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 74 days (2026-05-18 to 2026-07-31). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -6543,7 +6641,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6586,7 +6684,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6629,7 +6727,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6672,7 +6770,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6715,7 +6813,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6813,7 +6911,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -6872,7 +6970,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6915,7 +7013,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6958,7 +7056,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7001,7 +7099,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -7228,7 +7326,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7271,7 +7369,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7314,11 +7412,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically +55 min from the sun on 27 upcoming days (2026-12-05 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +55 min from the sun on 26 upcoming days (2026-12-06 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -7330,12 +7428,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 27,
-          "first_date": "2026-12-05",
+          "count": 26,
+          "first_date": "2026-12-06",
           "last_date": "2026-12-31",
           "typical_offset_min": 55,
           "affected_dates": [
-            "2026-12-05",
             "2026-12-06",
             "2026-12-07",
             "2026-12-08",
@@ -7364,7 +7461,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            55,
             56,
             56,
             56,
@@ -7426,7 +7522,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7488,7 +7584,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7531,7 +7627,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7575,8 +7671,8 @@
     "suppress_times": [],
     "quality": {
       "status": "ok",
-      "checked_at": "2026-12-05",
-      "row_count": 81,
+      "checked_at": "2026-12-06",
+      "row_count": 83,
       "warnings": [],
       "issues": []
     },
@@ -7673,7 +7769,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7716,7 +7812,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7759,7 +7855,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7820,7 +7916,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7863,7 +7959,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -8172,7 +8268,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8234,7 +8330,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8277,7 +8373,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8320,7 +8416,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8363,7 +8459,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -8426,7 +8522,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8469,11 +8565,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Fajr jamaat is at or after sunrise on 262 days (2026-02-19 to 2026-11-07). Indicates a data error — Fajr jamaat must always be before sunrise."
+        "Fajr jamaat is at or after sunrise on 278 days (2026-02-12 to 2026-11-16). Indicates a data error — Fajr jamaat must always be before sunrise."
       ],
       "issues": [
         {
@@ -8485,10 +8581,17 @@
         {
           "type": "fajr_after_sunrise",
           "severity": "high",
-          "count": 262,
-          "first_date": "2026-02-19",
-          "last_date": "2026-11-07",
+          "count": 278,
+          "first_date": "2026-02-12",
+          "last_date": "2026-11-16",
           "affected_dates": [
+            "2026-02-12",
+            "2026-02-13",
+            "2026-02-14",
+            "2026-02-15",
+            "2026-02-16",
+            "2026-02-17",
+            "2026-02-18",
             "2026-02-19",
             "2026-02-20",
             "2026-02-21",
@@ -8750,7 +8853,16 @@
             "2026-11-04",
             "2026-11-05",
             "2026-11-06",
-            "2026-11-07"
+            "2026-11-07",
+            "2026-11-08",
+            "2026-11-09",
+            "2026-11-10",
+            "2026-11-11",
+            "2026-11-12",
+            "2026-11-13",
+            "2026-11-14",
+            "2026-11-15",
+            "2026-11-16"
           ],
           "action_taken": "none",
           "fix": "Investigate — likely a Mawaqit data bug for this masjid"
@@ -8786,7 +8898,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8829,7 +8941,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8872,7 +8984,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8915,7 +9027,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -8996,7 +9108,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -9077,7 +9189,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 61 days (2026-06-01 to 2026-07-31). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -9193,7 +9305,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -9236,7 +9348,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -9545,7 +9657,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -9588,7 +9700,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -9726,7 +9838,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -9769,7 +9881,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -10078,7 +10190,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -10138,7 +10250,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -10181,7 +10293,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -10237,7 +10349,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -10317,7 +10429,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -10360,7 +10472,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -10403,7 +10515,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -10712,7 +10824,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -11028,7 +11140,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -11071,7 +11183,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -11114,7 +11226,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -11157,7 +11269,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -11458,7 +11570,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -11519,7 +11631,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -11562,7 +11674,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -11833,7 +11945,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -11877,8 +11989,8 @@
     "suppress_times": [],
     "quality": {
       "status": "ok",
-      "checked_at": "2026-12-04",
-      "row_count": 200,
+      "checked_at": "2026-12-06",
+      "row_count": 202,
       "warnings": [],
       "issues": []
     },
@@ -11911,7 +12023,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 74 days (2026-06-01 to 2026-08-13). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -12040,7 +12152,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -12323,7 +12435,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12366,7 +12478,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12408,174 +12520,18 @@
       "source_url": "https://mawaqit.net/en/m/muslim-youth-foundation-manchester-m4-1dy-united-kingdom"
     },
     "quality": {
-      "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "status": "warnings",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
-        "Isha clamped to Maghrib on 31 days (2026-12-01 to 2026-12-31). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Fajr jamaat is at or after sunrise on 31 days (2026-12-01 to 2026-12-31). Indicates a data error — Fajr jamaat must always be before sunrise.",
-        "Sunrise/Maghrib UNSAFE: typically -951 min from the sun on 27 upcoming days (2026-12-05 to 2026-12-31)."
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
       ],
       "issues": [
-        {
-          "type": "isha_clamped",
-          "severity": "medium",
-          "count": 31,
-          "first_date": "2026-12-01",
-          "last_date": "2026-12-31",
-          "affected_dates": [
-            "2026-12-01",
-            "2026-12-02",
-            "2026-12-03",
-            "2026-12-04",
-            "2026-12-05",
-            "2026-12-06",
-            "2026-12-07",
-            "2026-12-08",
-            "2026-12-09",
-            "2026-12-10",
-            "2026-12-11",
-            "2026-12-12",
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15",
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23",
-            "2026-12-24",
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30",
-            "2026-12-31"
-          ],
-          "action_taken": "none (UI flags affected days for users)",
-          "fix": "Verify masjid's summer Isha policy if you believe these days should differ from Maghrib"
-        },
         {
           "type": "sehri_unconfigured",
           "severity": "medium",
           "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
           "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        },
-        {
-          "type": "fajr_after_sunrise",
-          "severity": "high",
-          "count": 31,
-          "first_date": "2026-12-01",
-          "last_date": "2026-12-31",
-          "affected_dates": [
-            "2026-12-01",
-            "2026-12-02",
-            "2026-12-03",
-            "2026-12-04",
-            "2026-12-05",
-            "2026-12-06",
-            "2026-12-07",
-            "2026-12-08",
-            "2026-12-09",
-            "2026-12-10",
-            "2026-12-11",
-            "2026-12-12",
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15",
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23",
-            "2026-12-24",
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30",
-            "2026-12-31"
-          ],
-          "action_taken": "none",
-          "fix": "Investigate — likely a Mawaqit data bug for this masjid",
-          "acknowledged": true
-        },
-        {
-          "type": "sun_times_unsafe",
-          "severity": "high",
-          "count": 27,
-          "first_date": "2026-12-05",
-          "last_date": "2026-12-31",
-          "typical_offset_min": -951,
-          "affected_dates": [
-            "2026-12-05",
-            "2026-12-06",
-            "2026-12-07",
-            "2026-12-08",
-            "2026-12-09",
-            "2026-12-10",
-            "2026-12-11",
-            "2026-12-12",
-            "2026-12-13",
-            "2026-12-14",
-            "2026-12-15",
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18",
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21",
-            "2026-12-22",
-            "2026-12-23",
-            "2026-12-24",
-            "2026-12-25",
-            "2026-12-26",
-            "2026-12-27",
-            "2026-12-28",
-            "2026-12-29",
-            "2026-12-30",
-            "2026-12-31"
-          ],
-          "affected_offsets": [
-            -951,
-            -951,
-            -951,
-            -950,
-            -950,
-            -950,
-            -949,
-            -949,
-            -949,
-            -949,
-            -949,
-            -950,
-            -950,
-            -950,
-            -950,
-            -951,
-            -951,
-            -952,
-            -952,
-            -953,
-            -953,
-            -954,
-            -955,
-            -956,
-            -957,
-            -958,
-            -959
-          ],
-          "action_taken": "none",
-          "fix": "Sunrise/Maghrib are typically -951 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
         }
       ]
     },
@@ -12610,12 +12566,12 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
         "Fajr jamaat is at or after sunrise on 54 days (2026-05-22 to 2026-07-14). Indicates a data error — Fajr jamaat must always be before sunrise.",
-        "Sunrise/Maghrib UNSAFE: typically +239 min from the sun on 27 upcoming days (2026-12-05 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +239 min from the sun on 26 upcoming days (2026-12-06 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -12693,12 +12649,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 27,
-          "first_date": "2026-12-05",
+          "count": 26,
+          "first_date": "2026-12-06",
           "last_date": "2026-12-31",
           "typical_offset_min": 239,
           "affected_dates": [
-            "2026-12-05",
             "2026-12-06",
             "2026-12-07",
             "2026-12-08",
@@ -12727,7 +12682,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            239,
             239,
             239,
             240,
@@ -12791,7 +12745,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12853,7 +12807,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12896,7 +12850,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12939,7 +12893,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -13221,7 +13175,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -13282,7 +13236,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -13342,7 +13296,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -13385,11 +13339,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Fajr jamaat is at or after sunrise on 211 days (2026-03-14 to 2026-10-10). Indicates a data error — Fajr jamaat must always be before sunrise.",
+        "Fajr jamaat is at or after sunrise on 227 days (2026-03-07 to 2026-10-19). Indicates a data error — Fajr jamaat must always be before sunrise.",
         "Sunrise/Maghrib UNSAFE: typically +717 min from the sun on 2 upcoming days (2026-12-08 to 2026-12-15)."
       ],
       "issues": [
@@ -13402,1212 +13356,17 @@
         {
           "type": "fajr_after_sunrise",
           "severity": "high",
-          "count": 211,
-          "first_date": "2026-03-14",
-          "last_date": "2026-10-10",
+          "count": 227,
+          "first_date": "2026-03-07",
+          "last_date": "2026-10-19",
           "affected_dates": [
-            "2026-03-14",
-            "2026-03-15",
-            "2026-03-16",
-            "2026-03-17",
-            "2026-03-18",
-            "2026-03-19",
-            "2026-03-20",
-            "2026-03-21",
-            "2026-03-22",
-            "2026-03-23",
-            "2026-03-24",
-            "2026-03-25",
-            "2026-03-26",
-            "2026-03-27",
-            "2026-03-28",
-            "2026-03-29",
-            "2026-03-30",
-            "2026-03-31",
-            "2026-04-01",
-            "2026-04-02",
-            "2026-04-03",
-            "2026-04-04",
-            "2026-04-05",
-            "2026-04-06",
-            "2026-04-07",
-            "2026-04-08",
-            "2026-04-09",
-            "2026-04-10",
-            "2026-04-11",
-            "2026-04-12",
-            "2026-04-13",
-            "2026-04-14",
-            "2026-04-15",
-            "2026-04-16",
-            "2026-04-17",
-            "2026-04-18",
-            "2026-04-19",
-            "2026-04-20",
-            "2026-04-21",
-            "2026-04-22",
-            "2026-04-23",
-            "2026-04-24",
-            "2026-04-25",
-            "2026-04-26",
-            "2026-04-27",
-            "2026-04-28",
-            "2026-04-29",
-            "2026-04-30",
-            "2026-05-01",
-            "2026-05-02",
-            "2026-05-03",
-            "2026-05-04",
-            "2026-05-05",
-            "2026-05-06",
-            "2026-05-07",
-            "2026-05-08",
-            "2026-05-09",
-            "2026-05-10",
-            "2026-05-11",
-            "2026-05-12",
-            "2026-05-13",
-            "2026-05-14",
-            "2026-05-15",
-            "2026-05-16",
-            "2026-05-17",
-            "2026-05-18",
-            "2026-05-19",
-            "2026-05-20",
-            "2026-05-21",
-            "2026-05-22",
-            "2026-05-23",
-            "2026-05-24",
-            "2026-05-25",
-            "2026-05-26",
-            "2026-05-27",
-            "2026-05-28",
-            "2026-05-29",
-            "2026-05-30",
-            "2026-05-31",
-            "2026-06-01",
-            "2026-06-02",
-            "2026-06-03",
-            "2026-06-04",
-            "2026-06-05",
-            "2026-06-06",
-            "2026-06-07",
-            "2026-06-08",
-            "2026-06-09",
-            "2026-06-10",
-            "2026-06-11",
-            "2026-06-12",
-            "2026-06-13",
-            "2026-06-14",
-            "2026-06-15",
-            "2026-06-16",
-            "2026-06-17",
-            "2026-06-18",
-            "2026-06-19",
-            "2026-06-20",
-            "2026-06-21",
-            "2026-06-22",
-            "2026-06-23",
-            "2026-06-24",
-            "2026-06-25",
-            "2026-06-26",
-            "2026-06-27",
-            "2026-06-28",
-            "2026-06-29",
-            "2026-06-30",
-            "2026-07-01",
-            "2026-07-02",
-            "2026-07-03",
-            "2026-07-04",
-            "2026-07-05",
-            "2026-07-06",
-            "2026-07-07",
-            "2026-07-08",
-            "2026-07-09",
-            "2026-07-10",
-            "2026-07-11",
-            "2026-07-12",
-            "2026-07-13",
-            "2026-07-14",
-            "2026-07-15",
-            "2026-07-16",
-            "2026-07-17",
-            "2026-07-18",
-            "2026-07-19",
-            "2026-07-20",
-            "2026-07-21",
-            "2026-07-22",
-            "2026-07-23",
-            "2026-07-24",
-            "2026-07-25",
-            "2026-07-26",
-            "2026-07-27",
-            "2026-07-28",
-            "2026-07-29",
-            "2026-07-30",
-            "2026-07-31",
-            "2026-08-01",
-            "2026-08-02",
-            "2026-08-03",
-            "2026-08-04",
-            "2026-08-05",
-            "2026-08-06",
-            "2026-08-07",
-            "2026-08-08",
-            "2026-08-09",
-            "2026-08-10",
-            "2026-08-11",
-            "2026-08-12",
-            "2026-08-13",
-            "2026-08-14",
-            "2026-08-15",
-            "2026-08-16",
-            "2026-08-17",
-            "2026-08-18",
-            "2026-08-19",
-            "2026-08-20",
-            "2026-08-21",
-            "2026-08-22",
-            "2026-08-23",
-            "2026-08-24",
-            "2026-08-25",
-            "2026-08-26",
-            "2026-08-27",
-            "2026-08-28",
-            "2026-08-29",
-            "2026-08-30",
-            "2026-08-31",
-            "2026-09-01",
-            "2026-09-02",
-            "2026-09-03",
-            "2026-09-04",
-            "2026-09-05",
-            "2026-09-06",
-            "2026-09-07",
-            "2026-09-08",
-            "2026-09-09",
-            "2026-09-10",
-            "2026-09-11",
-            "2026-09-12",
-            "2026-09-13",
-            "2026-09-14",
-            "2026-09-15",
-            "2026-09-16",
-            "2026-09-17",
-            "2026-09-18",
-            "2026-09-19",
-            "2026-09-20",
-            "2026-09-21",
-            "2026-09-22",
-            "2026-09-23",
-            "2026-09-24",
-            "2026-09-25",
-            "2026-09-26",
-            "2026-09-27",
-            "2026-09-28",
-            "2026-09-29",
-            "2026-09-30",
-            "2026-10-01",
-            "2026-10-02",
-            "2026-10-03",
-            "2026-10-04",
-            "2026-10-05",
-            "2026-10-06",
-            "2026-10-07",
-            "2026-10-08",
-            "2026-10-09",
-            "2026-10-10"
-          ],
-          "action_taken": "none",
-          "fix": "Investigate — likely a Mawaqit data bug for this masjid"
-        },
-        {
-          "type": "sun_times_unsafe",
-          "severity": "medium",
-          "count": 2,
-          "first_date": "2026-12-08",
-          "last_date": "2026-12-15",
-          "typical_offset_min": 717,
-          "affected_dates": [
-            "2026-12-08",
-            "2026-12-15"
-          ],
-          "affected_offsets": [
-            -49,
-            717
-          ],
-          "action_taken": "none (per-day notice on the masjid page)",
-          "fix": "Sunrise/Maghrib are typically +717 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "plashet_grove_masjid",
-    "display_name": "Plashet Grove Masjid",
-    "city": "",
-    "latitude": 51.5385537,
-    "longitude": 0.0425807,
-    "country_code": "GB",
-    "website": "https://plashetgrovemasjid.org/",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/ef4309bc-b7a8-4427-9817-42c21ac2817e/mosque/1f10a4a6-5696-6f0c-a0ef-0a58a9feac02.png",
-    "address": "Plashet Grove, Plashet, Newham, E6 1BX",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Markaz Ud Dawat Wal Irshad",
-    "timezone": "Europe/London",
-    "jummah_times": "13:30",
-    "csv": "plashet_grove_masjid.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "plashet-grove-masjid-london-e6-1bx-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/plashet-grove-masjid-london-e6-1bx-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "display_name": "Masjid Quba Trust",
-    "slug": "quba",
-    "csv": "quba.csv",
-    "lat": 52.5127,
-    "lon": -1.9206,
-    "notes": "Moonsighting is subject to change. Daily Zuhr Jama'at = 1:00pm. Jumuah Sermon = 12:10pm. Jumuah Jama'at = 12:45pm. Phase 4 building appeal: death and welfare building + front canopy extension. Sort Code: 20-09-03, Account Number: 20568279, Account name: Masjid Quba Trust.",
-    "address": "316 Hamstead Road, Handsworth, Birmingham, B20 2RA",
-    "phone": "07377 985866",
-    "month": "November 2026",
-    "islamic_month": "Jumadal Awwal – Jumad'athani 1447",
-    "jummah_times": "Jumuah Sermon: 12:10pm, Jumuah Jama'at: 12:45pm",
-    "eid_salah": "7:30am & 9:00am. English sermons will start 30 mins before salah",
-    "sadaqatul_fitr": "£4.50",
-    "radio_frequency": "454.3500",
-    "is_stale": false,
-    "source_image": "sources/quba.webp",
-    "approved": true,
-    "pending_update": false,
-    "provider": {
-      "type": "image",
-      "ref": {
-        "source_image": "sources/quba.webp"
-      },
-      "source_url": "/data/sources/quba.webp"
-    }
-  },
-  {
-    "slug": "quba_aston",
-    "display_name": "Quba Islamic Centre",
-    "city": "Birmingham",
-    "latitude": 52.492565,
-    "longitude": -1.8757116,
-    "country_code": "GB",
-    "website": "https://qubaic.org",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/08f12a45-41d4-4210-81c2-53dbeb328417/mosque/1f146315-89b8-6f76-a35e-0a58a9feac02.png",
-    "address": "Oliver Street, Nechells, Birmingham, B7 4NY",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "QUBA Islamic & Cultural Centre",
-    "timezone": "Europe/London",
-    "jummah_times": "13:15, 14:15",
-    "csv": "quba_aston.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "quba-islamic-cultural-centre-birmingham-b7-4ny-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/quba-islamic-cultural-centre-birmingham-b7-4ny-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "rabbaniah_islamic_cultural_centre",
-    "display_name": "Rabbaniah Islamic Cultural Centre",
-    "city": "",
-    "latitude": 51.4748984,
-    "longitude": -3.1870847,
-    "country_code": "GB",
-    "website": "",
-    "logo": "",
-    "address": "Clare Road, Grangetown, Cardiff, CF11 6QP",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Rabbaniah Islamic Cultural Centre",
-    "timezone": "Europe/London",
-    "jummah_times": "14:00, 14:30",
-    "csv": "rabbaniah_islamic_cultural_centre.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "rabbaniah-islamic-cultural-centre-cardiff-cf11-6qp-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/rabbaniah-islamic-cultural-centre-cardiff-cf11-6qp-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "display_name": "Masjid Sheikh Rauf Barzenji",
-    "slug": "raufbarzenji",
-    "csv": "raufbarzenji.csv",
-    "address": "Parsonage Street, Manchester, M15 5WD",
-    "phone": "07918551688",
-    "month": "October 2026",
-    "islamic_month": "",
-    "jummah_times": "1st Khutbah in Kurdish & English at 1:00, 2nd Khutbah in Arabic at 2:00",
-    "eid_salah": "",
-    "sadaqatul_fitr": "",
-    "radio_frequency": "",
-    "approved": true,
-    "is_stale": false,
-    "notes": "Dhuhr is closed on Saturdays and Sundays. Friday Jumu'ah: 1st Jamat at 1:00, 2nd Jamat at 2:00. Contact: info@mkcc-uk.org, www.mkcc-uk.org. Social: @MKCC (YouTube), @MKCC_UK (Telegram), @MKCC.UK (Facebook/Instagram/TikTok).",
-    "source_image": "sources/raufbarzenji.png",
-    "lat": 53.4608698,
-    "lon": -2.2513595,
-    "provider": {
-      "type": "image",
-      "ref": {
-        "source_image": "sources/raufbarzenji.png"
-      },
-      "source_url": "/data/sources/raufbarzenji.png"
-    }
-  },
-  {
-    "slug": "redbridge_muslim_community_centre",
-    "display_name": "Redbridge Muslim Community Centre",
-    "city": "",
-    "latitude": 51.573051752109,
-    "longitude": 0.084335676444312,
-    "country_code": "GB",
-    "website": "",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/0ccea753-ef7c-4a63-9ca8-1c8a88870b56/mosque/1eebd19e-ef3f-6272-acb3-06acfcd1c88a.jpg",
-    "address": "Eastern Avenue, Newbury Park, Redbridge, IG2 6PE",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Install the Mawaqit application on your phone and choose the Redbridge Muslim Community Center to set up this live timetable.",
-    "timezone": "Europe/London",
-    "jummah_times": "13:20, 14:10",
-    "csv": "redbridge_muslim_community_centre.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "rmcc-ilford-ig2-6pe-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/rmcc-ilford-ig2-6pe-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": [
-      "fajr_after_sunrise"
-    ]
-  },
-  {
-    "slug": "roxburgh_street_masjid",
-    "display_name": "Roxburgh Street Masjid",
-    "city": "",
-    "latitude": 55.947553214504,
-    "longitude": -3.1830538105799,
-    "country_code": "GB",
-    "website": "https://roxburgh-street-masjid.co.uk",
-    "logo": "",
-    "address": "13 Roxburgh Street, Southside, City of Edinburgh, EH8 9TA",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": null,
-    "timezone": "UTC",
-    "jummah_times": "13:30",
-    "csv": "roxburgh_street_masjid.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "medina-mosque-trust-eh8-9ta-edinburgh-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/medina-mosque-trust-eh8-9ta-edinburgh-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "shah_jalal_mosque",
-    "display_name": "Shah Jalal Mosque",
-    "city": "",
-    "latitude": 51.4931384,
-    "longitude": -3.1736001,
-    "country_code": "GB",
-    "website": "",
-    "logo": "",
-    "address": "Crwys Road, Plasnewydd, Cardiff, CF24 4NJ",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Shah Jalal Mosque & Islamic Culture Centre",
-    "timezone": "Europe/London",
-    "jummah_times": "13:45",
-    "csv": "shah_jalal_mosque.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "shah-jalal-mosque-cardiff-cf24-4nj-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/shah-jalal-mosque-cardiff-cf24-4nj-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "shah_poran_mosque",
-    "display_name": "Shah Poran Mosque",
-    "city": "",
-    "latitude": 51.5909457,
-    "longitude": -2.9835106,
-    "country_code": "GB",
-    "website": "",
-    "logo": "",
-    "address": "Hereford Street, Victoria, Newport, NP9 8DT",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": null,
-    "timezone": "Europe/London",
-    "jummah_times": "14:15",
-    "csv": "shah_poran_mosque.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "shah-poran-mosque-newport-np9-8dt-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/shah-poran-mosque-newport-np9-8dt-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Fajr jamaat is at or after sunrise on 12 days (2026-09-21 to 2026-10-31). Indicates a data error — Fajr jamaat must always be before sunrise."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        },
-        {
-          "type": "fajr_after_sunrise",
-          "severity": "high",
-          "count": 12,
-          "first_date": "2026-09-21",
-          "last_date": "2026-10-31",
-          "affected_dates": [
-            "2026-09-21",
-            "2026-09-22",
-            "2026-09-23",
-            "2026-09-24",
-            "2026-09-25",
-            "2026-09-26",
-            "2026-09-27",
-            "2026-09-28",
-            "2026-09-29",
-            "2026-09-30",
-            "2026-10-29",
-            "2026-10-31"
-          ],
-          "action_taken": "none",
-          "fix": "Investigate — likely a Mawaqit data bug for this masjid",
-          "acknowledged": true
-        }
-      ]
-    },
-    "acknowledged_issues": [
-      "fajr_after_sunrise"
-    ]
-  },
-  {
-    "slug": "shahjalal_jame_mosque",
-    "display_name": "Shahjalal Jame Mosque",
-    "city": "Bristol",
-    "latitude": 51.470711155886,
-    "longitude": -2.5638484954834,
-    "country_code": "GB",
-    "website": "https://shahjalalmosquebristol.co.uk/",
-    "logo": "",
-    "address": "Redding Road, Eastville, Bristol, BS5 6PE",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": null,
-    "timezone": "Europe/London",
-    "jummah_times": "13:30, 14:00",
-    "csv": "shahjalal_jame_mosque.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "shahjalal-jame-mosque-bristol-bs5-6pe-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/shahjalal-jame-mosque-bristol-bs5-6pe-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "sketty_mosque_community_centre",
-    "display_name": "Sketty Mosque & Community Centre",
-    "city": "",
-    "latitude": 51.6160588,
-    "longitude": -3.990131,
-    "country_code": "GB",
-    "website": "https://skettymosque.org/",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/de0e0a50-0bff-4502-8bbf-66d911a434c0/mosque/1ef4e684-9155-61da-93cd-0eccd22c0f01.png",
-    "address": "Sketty Park Road, Sketty, Swansea, SA2 9AS",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "WICAS",
-    "timezone": "Europe/London",
-    "jummah_times": "13:30",
-    "csv": "sketty_mosque_community_centre.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "sketty-mosque-and-community-centre-sketty-swansea-sa2-9as-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/sketty-mosque-and-community-centre-sketty-swansea-sa2-9as-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "display_name": "Jami Masjid",
-    "slug": "smethwick",
-    "csv": "smethwick.csv",
-    "address": "10-13 Lewisham Road, Smethwick, West Midlands, B66 2BP",
-    "phone": "0121 558 8204 / 07943745332",
-    "month": "February-March 2026",
-    "islamic_month": "Ramadan 1447",
-    "jummah_times": "Jumu'ah Jamat 1:05",
-    "eid_salah": "1st Jamat 8:00am, 2nd Jamat 10:00am",
-    "sadaqatul_fitr": "£7",
-    "radio_frequency": "453.5625 Mhz",
-    "approved": true,
-    "is_stale": false,
-    "notes": "Late night Taraweeh will take place (Sun-Thu) 12:15am / (Fri-Sat) 1:15am. Annual Community Iftar will take place on Mon 9th March 2026, programme will start after Asr salah. Ramadan Appeal: £150K remaining to complete the Masjid Extension works.",
-    "source_image": "sources/smethwick.jpg",
-    "lat": 52.5007274,
-    "lon": -1.9661248
-  },
-  {
-    "slug": "south_birmingham_central_masjid",
-    "display_name": "South Birmingham Central Masjid",
-    "city": "Birmingham",
-    "latitude": 52.4432816,
-    "longitude": -1.8565489,
-    "country_code": "GB",
-    "website": "https://www.facebook.com/SBCMasjid",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/33c97ff3-0337-410d-8c4b-1f8792046015/mosque/1eea8ed7-9610-67c4-a817-066ed47a7584.png",
-    "address": "1 College Road, Sparkhill, Birmingham, B13 9LS",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "South Birmingham Central Masjid",
-    "timezone": "Europe/London",
-    "jummah_times": "13:30, 14:15, 15:00",
-    "csv": "south_birmingham_central_masjid.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "south-birmingham-central-masjid-birmingham-b139ls-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/south-birmingham-central-masjid-birmingham-b139ls-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "south_wales_islamic_centre",
-    "display_name": "South Wales Islamic Centre",
-    "city": "Cardiff",
-    "latitude": 51.468097969879,
-    "longitude": -3.1694751977921,
-    "country_code": "GB",
-    "website": "http://theswic.org.uk/",
-    "logo": "",
-    "address": "Alice Street, Cardiff City Centre, Cardiff, CF10 5LB",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "South Wales Islamic Centre",
-    "timezone": "Europe/London",
-    "jummah_times": "12:30",
-    "csv": "south_wales_islamic_centre.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "south-wales-cardiff"
-      },
-      "source_url": "https://mawaqit.net/en/m/south-wales-cardiff"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "stoney_lane_islamic_community_centre",
-    "display_name": "Stoney Lane Islamic Community Centre",
-    "city": "Birmingham",
-    "latitude": 52.4545049,
-    "longitude": -1.8732774,
-    "country_code": "GB",
-    "website": "",
-    "logo": "",
-    "address": "Wilton Road, Sparkhill, Birmingham, B12 8AJ",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Stoney Lane Islamic Community Centre",
-    "timezone": "Europe/London",
-    "jummah_times": "13:45",
-    "csv": "stoney_lane_islamic_community_centre.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "stoney-lane-islamic-community-centre-birmingham-b128aj-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/stoney-lane-islamic-community-centre-birmingham-b128aj-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "stratford_islamic_association",
-    "display_name": "Stratford Islamic Association",
-    "city": "",
-    "latitude": 51.549180971004,
-    "longitude": 0.0016710960972199,
-    "country_code": "GB",
-    "website": "https://stratfordislamicassociation.com",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/25df1ebf-201d-4fc3-98d5-90dd0af122ed/mosque/1f1459e2-55d3-6b98-afa0-0a58a9feac02.png",
-    "address": "3 Brydges Road, Maryland, Newham, E15 1NA",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Stratford Islamic Association",
-    "timezone": "Europe/London",
-    "jummah_times": "13:20",
-    "csv": "stratford_islamic_association.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "stratford-islamic-association-london-e15-1na-united-kingdom-1"
-      },
-      "source_url": "https://mawaqit.net/en/m/stratford-islamic-association-london-e15-1na-united-kingdom-1"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "sultan_bahu_centre",
-    "display_name": "Sultan Bahu Centre",
-    "city": "Birmingham",
-    "latitude": 52.492097727352,
-    "longitude": -1.8231934455078,
-    "country_code": "GB",
-    "website": "https://sultanbahucentre.org.uk/",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/68f2b9de-61ed-4ffa-bd87-ecd7aed405a6/mosque/1f0c9cc8-d8e3-61e8-925f-0a58a9feac02.jpeg",
-    "address": "17-22 Emerald Court, Ward End, Birmingham, B8 2LS",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Sultan Bahu Centre",
-    "timezone": "Europe/London",
-    "jummah_times": "13:00",
-    "csv": "sultan_bahu_centre.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "sultan-bahu-centre-birmingham-b8-2ls-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/sultan-bahu-centre-birmingham-b8-2ls-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "swansea_mosque",
-    "display_name": "Swansea Mosque",
-    "city": "",
-    "latitude": 51.6184973,
-    "longitude": -3.9527661,
-    "country_code": "GB",
-    "website": "http://www.swanseamosque.org",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/295ea355-0a00-4390-8c13-13d00da635b5/mosque/1f0f7aab-66b8-6e7e-84e6-0ad2b2862125.png",
-    "address": "George Street, Castle, Swansea, SA1 4DG",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Swansea Mosque & Islamic Community Centre",
-    "timezone": "Europe/London",
-    "jummah_times": "13:30",
-    "csv": "swansea_mosque.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "swansea-mosque-swansea-sa1-4dg-united-kingdom-1"
-      },
-      "source_url": "https://mawaqit.net/en/m/swansea-mosque-swansea-sa1-4dg-united-kingdom-1"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "taiba_welfare_foundation",
-    "display_name": "Taiba Welfare Foundation",
-    "city": "",
-    "latitude": 51.614489626778,
-    "longitude": -0.27675272215957,
-    "country_code": "GB",
-    "website": "https://taibafoundation.org/",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/8aaade48-958b-4633-b789-3a721e6fce78/mosque/1ef1f048-4c20-6d74-b569-0ecb5e3f0f5f.jpeg",
-    "address": "Rectory Lane, Edgware, Barnet, HA8 7LG",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Taiba Welfare Foundation",
-    "timezone": "Europe/London",
-    "jummah_times": "13:15, 14:00",
-    "csv": "taiba_welfare_foundation.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "taiba-welfare-foundation-greater-london-ha8-7lg-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/taiba-welfare-foundation-greater-london-ha8-7lg-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "taleem_mosque_community_centre",
-    "display_name": "Taleem Mosque & Community Centre",
-    "city": "",
-    "latitude": 51.477864894959,
-    "longitude": 0.32483368186331,
-    "country_code": "GB",
-    "website": "http://www.taleemmosque.com",
-    "logo": "",
-    "address": "21-23 Clarence Road, Grays Riverside, Thurrock, RM17 6QA",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Taleem Mosque & Community Centre",
-    "timezone": "Europe/London",
-    "jummah_times": "12:30, 13:30",
-    "csv": "taleem_mosque_community_centre.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "taleem-mosque-and-community-centre-grays-rm17-6qa-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/taleem-mosque-and-community-centre-grays-rm17-6qa-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "talimul_quran_uk",
-    "display_name": "Talimul Quran Uk",
-    "city": "",
-    "latitude": 51.546903,
-    "longitude": 0.0060327,
-    "country_code": "GB",
-    "website": "http://talimulquranuk.com",
-    "logo": "",
-    "address": "59 Leytonstone Road, Maryland, Newham, E15 1JA",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Talimul Quran UK",
-    "timezone": "UTC",
-    "jummah_times": "13:30, 14:15",
-    "csv": "talimul_quran_uk.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "talimul-quran-uk-london-e15-1ja-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/talimul-quran-uk-london-e15-1ja-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "tamworth_masjid",
-    "display_name": "Tamworth Masjid",
-    "city": "",
-    "latitude": 52.619005578935,
-    "longitude": -1.6862079900742,
-    "country_code": "GB",
-    "website": "https://www.facebook.com/tamworthmasjid",
-    "logo": "https://cdn.mawaqit.net/images/backend/mosque/6de5e409-74ea-4242-a5cf-5bafc6b5cc95/mosque/1f0dd9f1-a56a-65c0-a985-0a58a9feac02.png",
-    "address": "Greatmead, Belgrave, Tamworth, B77 1DL",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": "Tamworth Community Hub",
-    "timezone": "Europe/London",
-    "jummah_times": "13:30, 14:30",
-    "csv": "tamworth_masjid.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "tamworth-community-hub-tamworth-b77-1dl-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/tamworth-community-hub-tamworth-b77-1dl-united-kingdom"
-    },
-    "quality": {
-      "status": "warnings",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        }
-      ]
-    },
-    "acknowledged_issues": []
-  },
-  {
-    "slug": "tawakal_masjid",
-    "display_name": "Tawakal Masjid",
-    "city": "London",
-    "latitude": 51.5377133,
-    "longitude": -0.2495035,
-    "country_code": "GB",
-    "website": "",
-    "logo": "",
-    "address": "Craven Park Road, Harlesden, Brent, NW10 8SE",
-    "address_source": "geocoded",
-    "phone": "",
-    "email": "",
-    "notes": "",
-    "association": null,
-    "timezone": "Europe/London",
-    "jummah_times": "13:15",
-    "csv": "tawakal_masjid.csv",
-    "provider": {
-      "type": "mawaqit",
-      "ref": {
-        "path": "tawakal-masjid-london-nw10-8se-united-kingdom"
-      },
-      "source_url": "https://mawaqit.net/en/m/tawakal-masjid-london-nw10-8se-united-kingdom"
-    },
-    "quality": {
-      "status": "needs_review",
-      "checked_at": "2026-11-29",
-      "row_count": 365,
-      "warnings": [
-        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Fajr jamaat is at or after sunrise on 212 days (2026-03-14 to 2026-10-11). Indicates a data error — Fajr jamaat must always be before sunrise."
-      ],
-      "issues": [
-        {
-          "type": "sehri_unconfigured",
-          "severity": "medium",
-          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
-          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
-        },
-        {
-          "type": "fajr_after_sunrise",
-          "severity": "high",
-          "count": 212,
-          "first_date": "2026-03-14",
-          "last_date": "2026-10-11",
-          "affected_dates": [
+            "2026-03-07",
+            "2026-03-08",
+            "2026-03-09",
+            "2026-03-10",
+            "2026-03-11",
+            "2026-03-12",
+            "2026-03-13",
             "2026-03-14",
             "2026-03-15",
             "2026-03-16",
@@ -14819,7 +13578,1233 @@
             "2026-10-08",
             "2026-10-09",
             "2026-10-10",
-            "2026-10-11"
+            "2026-10-11",
+            "2026-10-12",
+            "2026-10-13",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-10-18",
+            "2026-10-19"
+          ],
+          "action_taken": "none",
+          "fix": "Investigate — likely a Mawaqit data bug for this masjid"
+        },
+        {
+          "type": "sun_times_unsafe",
+          "severity": "high",
+          "count": 2,
+          "first_date": "2026-12-08",
+          "last_date": "2026-12-15",
+          "typical_offset_min": 717,
+          "affected_dates": [
+            "2026-12-08",
+            "2026-12-15"
+          ],
+          "affected_offsets": [
+            -49,
+            717
+          ],
+          "action_taken": "none",
+          "fix": "Sunrise/Maghrib are typically +717 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "plashet_grove_masjid",
+    "display_name": "Plashet Grove Masjid",
+    "city": "",
+    "latitude": 51.5385537,
+    "longitude": 0.0425807,
+    "country_code": "GB",
+    "website": "https://plashetgrovemasjid.org/",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/ef4309bc-b7a8-4427-9817-42c21ac2817e/mosque/1f10a4a6-5696-6f0c-a0ef-0a58a9feac02.png",
+    "address": "Plashet Grove, Plashet, Newham, E6 1BX",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Markaz Ud Dawat Wal Irshad",
+    "timezone": "Europe/London",
+    "jummah_times": "13:30",
+    "csv": "plashet_grove_masjid.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "plashet-grove-masjid-london-e6-1bx-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/plashet-grove-masjid-london-e6-1bx-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "display_name": "Masjid Quba Trust",
+    "slug": "quba",
+    "csv": "quba.csv",
+    "lat": 52.5127,
+    "lon": -1.9206,
+    "notes": "Moonsighting is subject to change. Daily Zuhr Jama'at = 1:00pm. Jumuah Sermon = 12:10pm. Jumuah Jama'at = 12:45pm. Phase 4 building appeal: death and welfare building + front canopy extension. Sort Code: 20-09-03, Account Number: 20568279, Account name: Masjid Quba Trust.",
+    "address": "316 Hamstead Road, Handsworth, Birmingham, B20 2RA",
+    "phone": "07377 985866",
+    "month": "November 2026",
+    "islamic_month": "Jumadal Awwal – Jumad'athani 1447",
+    "jummah_times": "Jumuah Sermon: 12:10pm, Jumuah Jama'at: 12:45pm",
+    "eid_salah": "7:30am & 9:00am. English sermons will start 30 mins before salah",
+    "sadaqatul_fitr": "£4.50",
+    "radio_frequency": "454.3500",
+    "is_stale": false,
+    "source_image": "sources/quba.webp",
+    "approved": true,
+    "pending_update": false,
+    "provider": {
+      "type": "image",
+      "ref": {
+        "source_image": "sources/quba.webp"
+      },
+      "source_url": "/data/sources/quba.webp"
+    }
+  },
+  {
+    "slug": "quba_aston",
+    "display_name": "Quba Islamic Centre",
+    "city": "Birmingham",
+    "latitude": 52.492565,
+    "longitude": -1.8757116,
+    "country_code": "GB",
+    "website": "https://qubaic.org",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/08f12a45-41d4-4210-81c2-53dbeb328417/mosque/1f146315-89b8-6f76-a35e-0a58a9feac02.png",
+    "address": "Oliver Street, Nechells, Birmingham, B7 4NY",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "QUBA Islamic & Cultural Centre",
+    "timezone": "Europe/London",
+    "jummah_times": "13:15, 14:15",
+    "csv": "quba_aston.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "quba-islamic-cultural-centre-birmingham-b7-4ny-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/quba-islamic-cultural-centre-birmingham-b7-4ny-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "rabbaniah_islamic_cultural_centre",
+    "display_name": "Rabbaniah Islamic Cultural Centre",
+    "city": "",
+    "latitude": 51.4748984,
+    "longitude": -3.1870847,
+    "country_code": "GB",
+    "website": "",
+    "logo": "",
+    "address": "Clare Road, Grangetown, Cardiff, CF11 6QP",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Rabbaniah Islamic Cultural Centre",
+    "timezone": "Europe/London",
+    "jummah_times": "14:00, 14:30",
+    "csv": "rabbaniah_islamic_cultural_centre.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "rabbaniah-islamic-cultural-centre-cardiff-cf11-6qp-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/rabbaniah-islamic-cultural-centre-cardiff-cf11-6qp-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "display_name": "Masjid Sheikh Rauf Barzenji",
+    "slug": "raufbarzenji",
+    "csv": "raufbarzenji.csv",
+    "address": "Parsonage Street, Manchester, M15 5WD",
+    "phone": "07918551688",
+    "month": "October 2026",
+    "islamic_month": "",
+    "jummah_times": "1st Khutbah in Kurdish & English at 1:00, 2nd Khutbah in Arabic at 2:00",
+    "eid_salah": "",
+    "sadaqatul_fitr": "",
+    "radio_frequency": "",
+    "approved": true,
+    "is_stale": false,
+    "notes": "Dhuhr is closed on Saturdays and Sundays. Friday Jumu'ah: 1st Jamat at 1:00, 2nd Jamat at 2:00. Contact: info@mkcc-uk.org, www.mkcc-uk.org. Social: @MKCC (YouTube), @MKCC_UK (Telegram), @MKCC.UK (Facebook/Instagram/TikTok).",
+    "source_image": "sources/raufbarzenji.png",
+    "lat": 53.4608698,
+    "lon": -2.2513595,
+    "provider": {
+      "type": "image",
+      "ref": {
+        "source_image": "sources/raufbarzenji.png"
+      },
+      "source_url": "/data/sources/raufbarzenji.png"
+    }
+  },
+  {
+    "slug": "redbridge_muslim_community_centre",
+    "display_name": "Redbridge Muslim Community Centre",
+    "city": "",
+    "latitude": 51.573051752109,
+    "longitude": 0.084335676444312,
+    "country_code": "GB",
+    "website": "",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/0ccea753-ef7c-4a63-9ca8-1c8a88870b56/mosque/1eebd19e-ef3f-6272-acb3-06acfcd1c88a.jpg",
+    "address": "Eastern Avenue, Newbury Park, Redbridge, IG2 6PE",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Install the Mawaqit application on your phone and choose the Redbridge Muslim Community Center to set up this live timetable.",
+    "timezone": "Europe/London",
+    "jummah_times": "13:20, 14:10",
+    "csv": "redbridge_muslim_community_centre.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "rmcc-ilford-ig2-6pe-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/rmcc-ilford-ig2-6pe-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": [
+      "fajr_after_sunrise"
+    ]
+  },
+  {
+    "slug": "roxburgh_street_masjid",
+    "display_name": "Roxburgh Street Masjid",
+    "city": "",
+    "latitude": 55.947553214504,
+    "longitude": -3.1830538105799,
+    "country_code": "GB",
+    "website": "https://roxburgh-street-masjid.co.uk",
+    "logo": "",
+    "address": "13 Roxburgh Street, Southside, City of Edinburgh, EH8 9TA",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": null,
+    "timezone": "UTC",
+    "jummah_times": "13:30",
+    "csv": "roxburgh_street_masjid.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "medina-mosque-trust-eh8-9ta-edinburgh-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/medina-mosque-trust-eh8-9ta-edinburgh-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "shah_jalal_mosque",
+    "display_name": "Shah Jalal Mosque",
+    "city": "",
+    "latitude": 51.4931384,
+    "longitude": -3.1736001,
+    "country_code": "GB",
+    "website": "",
+    "logo": "",
+    "address": "Crwys Road, Plasnewydd, Cardiff, CF24 4NJ",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Shah Jalal Mosque & Islamic Culture Centre",
+    "timezone": "Europe/London",
+    "jummah_times": "13:45",
+    "csv": "shah_jalal_mosque.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "shah-jalal-mosque-cardiff-cf24-4nj-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/shah-jalal-mosque-cardiff-cf24-4nj-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "shah_poran_mosque",
+    "display_name": "Shah Poran Mosque",
+    "city": "",
+    "latitude": 51.5909457,
+    "longitude": -2.9835106,
+    "country_code": "GB",
+    "website": "",
+    "logo": "",
+    "address": "Hereford Street, Victoria, Newport, NP9 8DT",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": null,
+    "timezone": "Europe/London",
+    "jummah_times": "14:15",
+    "csv": "shah_poran_mosque.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "shah-poran-mosque-newport-np9-8dt-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/shah-poran-mosque-newport-np9-8dt-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
+        "Fajr jamaat is at or after sunrise on 12 days (2026-09-21 to 2026-10-31). Indicates a data error — Fajr jamaat must always be before sunrise."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        },
+        {
+          "type": "fajr_after_sunrise",
+          "severity": "high",
+          "count": 12,
+          "first_date": "2026-09-21",
+          "last_date": "2026-10-31",
+          "affected_dates": [
+            "2026-09-21",
+            "2026-09-22",
+            "2026-09-23",
+            "2026-09-24",
+            "2026-09-25",
+            "2026-09-26",
+            "2026-09-27",
+            "2026-09-28",
+            "2026-09-29",
+            "2026-09-30",
+            "2026-10-29",
+            "2026-10-31"
+          ],
+          "action_taken": "none",
+          "fix": "Investigate — likely a Mawaqit data bug for this masjid",
+          "acknowledged": true
+        }
+      ]
+    },
+    "acknowledged_issues": [
+      "fajr_after_sunrise"
+    ]
+  },
+  {
+    "slug": "shahjalal_jame_mosque",
+    "display_name": "Shahjalal Jame Mosque",
+    "city": "Bristol",
+    "latitude": 51.470711155886,
+    "longitude": -2.5638484954834,
+    "country_code": "GB",
+    "website": "https://shahjalalmosquebristol.co.uk/",
+    "logo": "",
+    "address": "Redding Road, Eastville, Bristol, BS5 6PE",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": null,
+    "timezone": "Europe/London",
+    "jummah_times": "13:30, 14:00",
+    "csv": "shahjalal_jame_mosque.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "shahjalal-jame-mosque-bristol-bs5-6pe-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/shahjalal-jame-mosque-bristol-bs5-6pe-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "sketty_mosque_community_centre",
+    "display_name": "Sketty Mosque & Community Centre",
+    "city": "",
+    "latitude": 51.6160588,
+    "longitude": -3.990131,
+    "country_code": "GB",
+    "website": "https://skettymosque.org/",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/de0e0a50-0bff-4502-8bbf-66d911a434c0/mosque/1ef4e684-9155-61da-93cd-0eccd22c0f01.png",
+    "address": "Sketty Park Road, Sketty, Swansea, SA2 9AS",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "WICAS",
+    "timezone": "Europe/London",
+    "jummah_times": "13:30",
+    "csv": "sketty_mosque_community_centre.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "sketty-mosque-and-community-centre-sketty-swansea-sa2-9as-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/sketty-mosque-and-community-centre-sketty-swansea-sa2-9as-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "display_name": "Jami Masjid",
+    "slug": "smethwick",
+    "csv": "smethwick.csv",
+    "address": "10-13 Lewisham Road, Smethwick, West Midlands, B66 2BP",
+    "phone": "0121 558 8204 / 07943745332",
+    "month": "February-March 2026",
+    "islamic_month": "Ramadan 1447",
+    "jummah_times": "Jumu'ah Jamat 1:05",
+    "eid_salah": "1st Jamat 8:00am, 2nd Jamat 10:00am",
+    "sadaqatul_fitr": "£7",
+    "radio_frequency": "453.5625 Mhz",
+    "approved": true,
+    "is_stale": false,
+    "notes": "Late night Taraweeh will take place (Sun-Thu) 12:15am / (Fri-Sat) 1:15am. Annual Community Iftar will take place on Mon 9th March 2026, programme will start after Asr salah. Ramadan Appeal: £150K remaining to complete the Masjid Extension works.",
+    "source_image": "sources/smethwick.jpg",
+    "lat": 52.5007274,
+    "lon": -1.9661248
+  },
+  {
+    "slug": "south_birmingham_central_masjid",
+    "display_name": "South Birmingham Central Masjid",
+    "city": "Birmingham",
+    "latitude": 52.4432816,
+    "longitude": -1.8565489,
+    "country_code": "GB",
+    "website": "https://www.facebook.com/SBCMasjid",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/33c97ff3-0337-410d-8c4b-1f8792046015/mosque/1eea8ed7-9610-67c4-a817-066ed47a7584.png",
+    "address": "1 College Road, Sparkhill, Birmingham, B13 9LS",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "South Birmingham Central Masjid",
+    "timezone": "Europe/London",
+    "jummah_times": "13:30, 14:15, 15:00",
+    "csv": "south_birmingham_central_masjid.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "south-birmingham-central-masjid-birmingham-b139ls-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/south-birmingham-central-masjid-birmingham-b139ls-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "south_wales_islamic_centre",
+    "display_name": "South Wales Islamic Centre",
+    "city": "Cardiff",
+    "latitude": 51.468097969879,
+    "longitude": -3.1694751977921,
+    "country_code": "GB",
+    "website": "http://theswic.org.uk/",
+    "logo": "",
+    "address": "Alice Street, Cardiff City Centre, Cardiff, CF10 5LB",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "South Wales Islamic Centre",
+    "timezone": "Europe/London",
+    "jummah_times": "12:30",
+    "csv": "south_wales_islamic_centre.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "south-wales-cardiff"
+      },
+      "source_url": "https://mawaqit.net/en/m/south-wales-cardiff"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "stoney_lane_islamic_community_centre",
+    "display_name": "Stoney Lane Islamic Community Centre",
+    "city": "Birmingham",
+    "latitude": 52.4545049,
+    "longitude": -1.8732774,
+    "country_code": "GB",
+    "website": "",
+    "logo": "",
+    "address": "Wilton Road, Sparkhill, Birmingham, B12 8AJ",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Stoney Lane Islamic Community Centre",
+    "timezone": "Europe/London",
+    "jummah_times": "13:45",
+    "csv": "stoney_lane_islamic_community_centre.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "stoney-lane-islamic-community-centre-birmingham-b128aj-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/stoney-lane-islamic-community-centre-birmingham-b128aj-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "stratford_islamic_association",
+    "display_name": "Stratford Islamic Association",
+    "city": "",
+    "latitude": 51.549180971004,
+    "longitude": 0.0016710960972199,
+    "country_code": "GB",
+    "website": "https://stratfordislamicassociation.com",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/25df1ebf-201d-4fc3-98d5-90dd0af122ed/mosque/1f1459e2-55d3-6b98-afa0-0a58a9feac02.png",
+    "address": "3 Brydges Road, Maryland, Newham, E15 1NA",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Stratford Islamic Association",
+    "timezone": "Europe/London",
+    "jummah_times": "13:20",
+    "csv": "stratford_islamic_association.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "stratford-islamic-association-london-e15-1na-united-kingdom-1"
+      },
+      "source_url": "https://mawaqit.net/en/m/stratford-islamic-association-london-e15-1na-united-kingdom-1"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "sultan_bahu_centre",
+    "display_name": "Sultan Bahu Centre",
+    "city": "Birmingham",
+    "latitude": 52.492097727352,
+    "longitude": -1.8231934455078,
+    "country_code": "GB",
+    "website": "https://sultanbahucentre.org.uk/",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/68f2b9de-61ed-4ffa-bd87-ecd7aed405a6/mosque/1f0c9cc8-d8e3-61e8-925f-0a58a9feac02.jpeg",
+    "address": "17-22 Emerald Court, Ward End, Birmingham, B8 2LS",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Sultan Bahu Centre",
+    "timezone": "Europe/London",
+    "jummah_times": "13:00",
+    "csv": "sultan_bahu_centre.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "sultan-bahu-centre-birmingham-b8-2ls-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/sultan-bahu-centre-birmingham-b8-2ls-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "swansea_mosque",
+    "display_name": "Swansea Mosque",
+    "city": "",
+    "latitude": 51.6184973,
+    "longitude": -3.9527661,
+    "country_code": "GB",
+    "website": "http://www.swanseamosque.org",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/295ea355-0a00-4390-8c13-13d00da635b5/mosque/1f0f7aab-66b8-6e7e-84e6-0ad2b2862125.png",
+    "address": "George Street, Castle, Swansea, SA1 4DG",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Swansea Mosque & Islamic Community Centre",
+    "timezone": "Europe/London",
+    "jummah_times": "13:30",
+    "csv": "swansea_mosque.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "swansea-mosque-swansea-sa1-4dg-united-kingdom-1"
+      },
+      "source_url": "https://mawaqit.net/en/m/swansea-mosque-swansea-sa1-4dg-united-kingdom-1"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "taiba_welfare_foundation",
+    "display_name": "Taiba Welfare Foundation",
+    "city": "",
+    "latitude": 51.614489626778,
+    "longitude": -0.27675272215957,
+    "country_code": "GB",
+    "website": "https://taibafoundation.org/",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/8aaade48-958b-4633-b789-3a721e6fce78/mosque/1ef1f048-4c20-6d74-b569-0ecb5e3f0f5f.jpeg",
+    "address": "Rectory Lane, Edgware, Barnet, HA8 7LG",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Taiba Welfare Foundation",
+    "timezone": "Europe/London",
+    "jummah_times": "13:15, 14:00",
+    "csv": "taiba_welfare_foundation.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "taiba-welfare-foundation-greater-london-ha8-7lg-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/taiba-welfare-foundation-greater-london-ha8-7lg-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "taleem_mosque_community_centre",
+    "display_name": "Taleem Mosque & Community Centre",
+    "city": "",
+    "latitude": 51.477864894959,
+    "longitude": 0.32483368186331,
+    "country_code": "GB",
+    "website": "http://www.taleemmosque.com",
+    "logo": "",
+    "address": "21-23 Clarence Road, Grays Riverside, Thurrock, RM17 6QA",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Taleem Mosque & Community Centre",
+    "timezone": "Europe/London",
+    "jummah_times": "12:30, 13:30",
+    "csv": "taleem_mosque_community_centre.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "taleem-mosque-and-community-centre-grays-rm17-6qa-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/taleem-mosque-and-community-centre-grays-rm17-6qa-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "talimul_quran_uk",
+    "display_name": "Talimul Quran Uk",
+    "city": "",
+    "latitude": 51.546903,
+    "longitude": 0.0060327,
+    "country_code": "GB",
+    "website": "http://talimulquranuk.com",
+    "logo": "",
+    "address": "59 Leytonstone Road, Maryland, Newham, E15 1JA",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Talimul Quran UK",
+    "timezone": "UTC",
+    "jummah_times": "13:30, 14:15",
+    "csv": "talimul_quran_uk.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "talimul-quran-uk-london-e15-1ja-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/talimul-quran-uk-london-e15-1ja-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "tamworth_masjid",
+    "display_name": "Tamworth Masjid",
+    "city": "",
+    "latitude": 52.619005578935,
+    "longitude": -1.6862079900742,
+    "country_code": "GB",
+    "website": "https://www.facebook.com/tamworthmasjid",
+    "logo": "https://cdn.mawaqit.net/images/backend/mosque/6de5e409-74ea-4242-a5cf-5bafc6b5cc95/mosque/1f0dd9f1-a56a-65c0-a985-0a58a9feac02.png",
+    "address": "Greatmead, Belgrave, Tamworth, B77 1DL",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": "Tamworth Community Hub",
+    "timezone": "Europe/London",
+    "jummah_times": "13:30, 14:30",
+    "csv": "tamworth_masjid.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "tamworth-community-hub-tamworth-b77-1dl-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/tamworth-community-hub-tamworth-b77-1dl-united-kingdom"
+    },
+    "quality": {
+      "status": "warnings",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        }
+      ]
+    },
+    "acknowledged_issues": []
+  },
+  {
+    "slug": "tawakal_masjid",
+    "display_name": "Tawakal Masjid",
+    "city": "London",
+    "latitude": 51.5377133,
+    "longitude": -0.2495035,
+    "country_code": "GB",
+    "website": "",
+    "logo": "",
+    "address": "Craven Park Road, Harlesden, Brent, NW10 8SE",
+    "address_source": "geocoded",
+    "phone": "",
+    "email": "",
+    "notes": "",
+    "association": null,
+    "timezone": "Europe/London",
+    "jummah_times": "13:15",
+    "csv": "tawakal_masjid.csv",
+    "provider": {
+      "type": "mawaqit",
+      "ref": {
+        "path": "tawakal-masjid-london-nw10-8se-united-kingdom"
+      },
+      "source_url": "https://mawaqit.net/en/m/tawakal-masjid-london-nw10-8se-united-kingdom"
+    },
+    "quality": {
+      "status": "needs_review",
+      "checked_at": "2026-12-06",
+      "row_count": 365,
+      "warnings": [
+        "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
+        "Fajr jamaat is at or after sunrise on 227 days (2026-03-07 to 2026-10-19). Indicates a data error — Fajr jamaat must always be before sunrise."
+      ],
+      "issues": [
+        {
+          "type": "sehri_unconfigured",
+          "severity": "medium",
+          "action_taken": "sehri_ends = fajr_start (Mawaqit's default)",
+          "fix": "Verify masjid's actual Suhoor cutoff during Ramadan"
+        },
+        {
+          "type": "fajr_after_sunrise",
+          "severity": "high",
+          "count": 227,
+          "first_date": "2026-03-07",
+          "last_date": "2026-10-19",
+          "affected_dates": [
+            "2026-03-07",
+            "2026-03-08",
+            "2026-03-09",
+            "2026-03-10",
+            "2026-03-11",
+            "2026-03-12",
+            "2026-03-13",
+            "2026-03-14",
+            "2026-03-15",
+            "2026-03-16",
+            "2026-03-17",
+            "2026-03-18",
+            "2026-03-19",
+            "2026-03-20",
+            "2026-03-21",
+            "2026-03-22",
+            "2026-03-23",
+            "2026-03-24",
+            "2026-03-25",
+            "2026-03-26",
+            "2026-03-27",
+            "2026-03-28",
+            "2026-03-29",
+            "2026-03-30",
+            "2026-03-31",
+            "2026-04-01",
+            "2026-04-02",
+            "2026-04-03",
+            "2026-04-04",
+            "2026-04-05",
+            "2026-04-06",
+            "2026-04-07",
+            "2026-04-08",
+            "2026-04-09",
+            "2026-04-10",
+            "2026-04-11",
+            "2026-04-12",
+            "2026-04-13",
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-16",
+            "2026-04-17",
+            "2026-04-18",
+            "2026-04-19",
+            "2026-04-20",
+            "2026-04-21",
+            "2026-04-22",
+            "2026-04-23",
+            "2026-04-24",
+            "2026-04-25",
+            "2026-04-26",
+            "2026-04-27",
+            "2026-04-28",
+            "2026-04-29",
+            "2026-04-30",
+            "2026-05-01",
+            "2026-05-02",
+            "2026-05-03",
+            "2026-05-04",
+            "2026-05-05",
+            "2026-05-06",
+            "2026-05-07",
+            "2026-05-08",
+            "2026-05-09",
+            "2026-05-10",
+            "2026-05-11",
+            "2026-05-12",
+            "2026-05-13",
+            "2026-05-14",
+            "2026-05-15",
+            "2026-05-16",
+            "2026-05-17",
+            "2026-05-18",
+            "2026-05-19",
+            "2026-05-20",
+            "2026-05-21",
+            "2026-05-22",
+            "2026-05-23",
+            "2026-05-24",
+            "2026-05-25",
+            "2026-05-26",
+            "2026-05-27",
+            "2026-05-28",
+            "2026-05-29",
+            "2026-05-30",
+            "2026-05-31",
+            "2026-06-01",
+            "2026-06-02",
+            "2026-06-03",
+            "2026-06-04",
+            "2026-06-05",
+            "2026-06-06",
+            "2026-06-07",
+            "2026-06-08",
+            "2026-06-09",
+            "2026-06-10",
+            "2026-06-11",
+            "2026-06-12",
+            "2026-06-13",
+            "2026-06-14",
+            "2026-06-15",
+            "2026-06-16",
+            "2026-06-17",
+            "2026-06-18",
+            "2026-06-19",
+            "2026-06-20",
+            "2026-06-21",
+            "2026-06-22",
+            "2026-06-23",
+            "2026-06-24",
+            "2026-06-25",
+            "2026-06-26",
+            "2026-06-27",
+            "2026-06-28",
+            "2026-06-29",
+            "2026-06-30",
+            "2026-07-01",
+            "2026-07-02",
+            "2026-07-03",
+            "2026-07-04",
+            "2026-07-05",
+            "2026-07-06",
+            "2026-07-07",
+            "2026-07-08",
+            "2026-07-09",
+            "2026-07-10",
+            "2026-07-11",
+            "2026-07-12",
+            "2026-07-13",
+            "2026-07-14",
+            "2026-07-15",
+            "2026-07-16",
+            "2026-07-17",
+            "2026-07-18",
+            "2026-07-19",
+            "2026-07-20",
+            "2026-07-21",
+            "2026-07-22",
+            "2026-07-23",
+            "2026-07-24",
+            "2026-07-25",
+            "2026-07-26",
+            "2026-07-27",
+            "2026-07-28",
+            "2026-07-29",
+            "2026-07-30",
+            "2026-07-31",
+            "2026-08-01",
+            "2026-08-02",
+            "2026-08-03",
+            "2026-08-04",
+            "2026-08-05",
+            "2026-08-06",
+            "2026-08-07",
+            "2026-08-08",
+            "2026-08-09",
+            "2026-08-10",
+            "2026-08-11",
+            "2026-08-12",
+            "2026-08-13",
+            "2026-08-14",
+            "2026-08-15",
+            "2026-08-16",
+            "2026-08-17",
+            "2026-08-18",
+            "2026-08-19",
+            "2026-08-20",
+            "2026-08-21",
+            "2026-08-22",
+            "2026-08-23",
+            "2026-08-24",
+            "2026-08-25",
+            "2026-08-26",
+            "2026-08-27",
+            "2026-08-28",
+            "2026-08-29",
+            "2026-08-30",
+            "2026-08-31",
+            "2026-09-01",
+            "2026-09-02",
+            "2026-09-03",
+            "2026-09-04",
+            "2026-09-05",
+            "2026-09-06",
+            "2026-09-07",
+            "2026-09-08",
+            "2026-09-09",
+            "2026-09-10",
+            "2026-09-11",
+            "2026-09-12",
+            "2026-09-13",
+            "2026-09-14",
+            "2026-09-15",
+            "2026-09-16",
+            "2026-09-17",
+            "2026-09-18",
+            "2026-09-19",
+            "2026-09-20",
+            "2026-09-21",
+            "2026-09-22",
+            "2026-09-23",
+            "2026-09-24",
+            "2026-09-25",
+            "2026-09-26",
+            "2026-09-27",
+            "2026-09-28",
+            "2026-09-29",
+            "2026-09-30",
+            "2026-10-01",
+            "2026-10-02",
+            "2026-10-03",
+            "2026-10-04",
+            "2026-10-05",
+            "2026-10-06",
+            "2026-10-07",
+            "2026-10-08",
+            "2026-10-09",
+            "2026-10-10",
+            "2026-10-11",
+            "2026-10-12",
+            "2026-10-13",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-10-18",
+            "2026-10-19"
           ],
           "action_taken": "none",
           "fix": "Investigate — likely a Mawaqit data bug for this masjid"
@@ -14855,7 +14840,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -14898,7 +14883,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -14981,7 +14966,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -15086,8 +15071,8 @@
     "suppress_times": [],
     "quality": {
       "status": "ok",
-      "checked_at": "2026-12-04",
-      "row_count": 200,
+      "checked_at": "2026-12-06",
+      "row_count": 202,
       "warnings": [],
       "issues": []
     },
@@ -15120,7 +15105,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -15205,11 +15190,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically +140 min from the sun on 27 upcoming days (2026-12-05 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +141 min from the sun on 26 upcoming days (2026-12-06 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -15221,12 +15206,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 27,
-          "first_date": "2026-12-05",
+          "count": 26,
+          "first_date": "2026-12-06",
           "last_date": "2026-12-31",
-          "typical_offset_min": 140,
+          "typical_offset_min": 141,
           "affected_dates": [
-            "2026-12-05",
             "2026-12-06",
             "2026-12-07",
             "2026-12-08",
@@ -15255,7 +15239,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            116,
             119,
             121,
             123,
@@ -15284,7 +15267,7 @@
             214
           ],
           "action_taken": "none",
-          "fix": "Sunrise/Maghrib are typically +140 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
+          "fix": "Sunrise/Maghrib are typically +141 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
         }
       ]
     },
@@ -15317,7 +15300,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -15376,7 +15359,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -15419,7 +15402,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 1 days (2026-06-01 to 2026-06-01). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -15475,7 +15458,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-06",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 75 days (2026-05-18 to 2026-07-31). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",

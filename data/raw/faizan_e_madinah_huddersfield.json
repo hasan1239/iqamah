@@ -107,9 +107,9 @@
       "content": null,
       "image": "https://cdn.mawaqit.net/images/backend/mosque/b4f4831c-f0e4-451a-89b2-567158cf3bef/message/1f07232d-6c75-64c6-95ec-0e07864874f5.jpg",
       "video": null,
-      "startDate": "2026-11-26 20:16",
+      "startDate": "2026-12-10 20:16",
       "endDate": "2027-05-31 20:16",
-      "updated": "2026-11-25 10:15",
+      "updated": "2026-12-05 15:53",
       "duration": 30,
       "isMobile": true,
       "isDesktop": true,
@@ -149,18 +149,18 @@
       "tvOrientation": "LANDSCAPE"
     },
     {
-      "id": 343449,
+      "id": 346094,
       "uuid": "b4f4831c-f0e4-451a-89b2-567158cf3bef",
       "title": "Weekly Sunnah Inspired Ijtima",
       "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/b4f4831c-f0e4-451a-89b2-567158cf3bef/message/1f1e8b9c-e5eb-66d6-ac4e-0a58a9feac02.jpg",
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/b4f4831c-f0e4-451a-89b2-567158cf3bef/message/1f1f0c41-bb58-6088-b621-0affc55eb4e7.jpg",
       "video": null,
-      "startDate": "2026-11-25 10:20",
-      "endDate": "2026-11-26 20:15",
-      "updated": "2026-11-25 10:20",
+      "startDate": "2026-12-05 15:53",
+      "endDate": "2026-12-10 20:15",
+      "updated": "2026-12-05 15:54",
       "duration": 30,
       "isMobile": true,
-      "isDesktop": false,
+      "isDesktop": true,
       "isAnnouncementScreen": false,
       "tvOrientation": "PORTRAIT"
     }
@@ -173,9 +173,9 @@
       "content": null,
       "image": "https://cdn.mawaqit.net/images/backend/mosque/b4f4831c-f0e4-451a-89b2-567158cf3bef/message/1f07232d-6c75-64c6-95ec-0e07864874f5.jpg",
       "video": null,
-      "startDate": "2026-11-26 20:16",
+      "startDate": "2026-12-10 20:16",
       "endDate": "2027-05-31 20:16",
-      "updated": "2026-11-25 10:15",
+      "updated": "2026-12-05 15:53",
       "duration": 30,
       "isMobile": true,
       "isDesktop": true,
@@ -183,18 +183,18 @@
       "tvOrientation": "LANDSCAPE"
     },
     {
-      "id": 343449,
+      "id": 346094,
       "uuid": "b4f4831c-f0e4-451a-89b2-567158cf3bef",
       "title": "Weekly Sunnah Inspired Ijtima",
       "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/b4f4831c-f0e4-451a-89b2-567158cf3bef/message/1f1e8b9c-e5eb-66d6-ac4e-0a58a9feac02.jpg",
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/b4f4831c-f0e4-451a-89b2-567158cf3bef/message/1f1f0c41-bb58-6088-b621-0affc55eb4e7.jpg",
       "video": null,
-      "startDate": "2026-11-25 10:20",
-      "endDate": "2026-11-26 20:15",
-      "updated": "2026-11-25 10:20",
+      "startDate": "2026-12-05 15:53",
+      "endDate": "2026-12-10 20:15",
+      "updated": "2026-12-05 15:54",
       "duration": 30,
       "isMobile": true,
-      "isDesktop": false,
+      "isDesktop": true,
       "isAnnouncementScreen": false,
       "tvOrientation": "PORTRAIT"
     }
@@ -218,13 +218,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:48",
-    "11:55",
-    "14:10",
-    "15:58",
-    "18:03"
+    "05:56",
+    "11:58",
+    "14:04",
+    "15:52",
+    "17:59"
   ],
-  "shuruq": "07:52",
+  "shuruq": "08:04",
   "calendar": [
     {
       "1": [

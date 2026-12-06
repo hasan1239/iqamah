@@ -13,7 +13,7 @@
     "10"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": null,
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "type": "MOSQUE",
   "partner": true,
   "name": "Ibn Abbas Islamic Centre - LONDON",
@@ -125,13 +127,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:49",
-    "11:52",
-    "13:41",
-    "16:04",
-    "17:39"
+    "05:53",
+    "11:53",
+    "13:39",
+    "16:01",
+    "17:37"
   ],
-  "shuruq": "07:31",
+  "shuruq": "07:35",
   "calendar": [
     {
       "1": [

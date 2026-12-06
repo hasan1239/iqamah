@@ -13,7 +13,7 @@
     "20"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": false,
   "duaAfterPrayerEnabled": false,
   "adhanVoice": null,
@@ -35,7 +35,7 @@
   "temperatureEnabled": true,
   "temperatureUnit": "C",
   "backgroundColor": "#525a3e",
-  "theme": "autumn",
+  "theme": "winter",
   "hadithLang": "ar",
   "wakeForFajrTime": null,
   "iqamaEnabled": true,
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "backgroundUrl": "https://cdn.mawaqit.net/images/backend/background/16.jpg",
   "type": "MOSQUE",
   "partner": true,
@@ -93,13 +95,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:23",
-    "11:50",
-    "13:51",
-    "16:17",
-    "18:17"
+    "05:49",
+    "11:55",
+    "13:34",
+    "15:54",
+    "18:00"
   ],
-  "shuruq": "07:23",
+  "shuruq": "07:55",
   "calendar": [
     {
       "1": [

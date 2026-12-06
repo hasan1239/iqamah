@@ -13,7 +13,7 @@
     "8"
   ],
   "hijriDateEnabled": false,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": false,
   "duaAfterPrayerEnabled": false,
   "adhanVoice": "hayya-ala-assalat",
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "type": "MOSQUE",
   "partner": true,
   "name": "Bow Muslim Community Centre",
@@ -109,13 +111,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:42",
-    "11:51",
-    "14:18",
-    "16:08",
-    "17:42"
+    "06:03",
+    "11:56",
+    "14:08",
+    "15:57",
+    "17:34"
   ],
-  "shuruq": "07:24",
+  "shuruq": "07:45",
   "calendar": [
     {
       "1": [

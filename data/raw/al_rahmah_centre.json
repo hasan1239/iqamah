@@ -13,7 +13,7 @@
     "8"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": "hayya-ala-assalat",
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "backgroundUrl": "https://cdn.mawaqit.net/images/backend/mosque/5bb580db-d0ee-41fd-a602-5ac9738a72cf/mosque/1effd94a-2fac-69ec-8446-0a2e1c0b5725.jpeg",
   "type": "MOSQUE",
   "partner": true,
@@ -327,13 +329,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:53",
-    "12:06",
-    "14:00",
-    "16:24",
-    "18:11"
+    "06:23",
+    "12:10",
+    "13:40",
+    "15:58",
+    "17:49"
   ],
-  "shuruq": "07:39",
+  "shuruq": "08:16",
   "calendar": [
     {
       "1": [
@@ -5679,7 +5681,7 @@
         "19:30"
       ],
       "4": [
-        "06:45",
+        "07:00",
         "12:45",
         "14:00",
         "15:59",
@@ -5695,14 +5697,14 @@
       "6": [
         "07:00",
         "12:45",
-        "14:00",
+        "15:00",
         "15:58",
         "19:30"
       ],
       "7": [
         "07:00",
         "12:45",
-        "15:00",
+        "14:00",
         "15:57",
         "19:30"
       ],
@@ -5744,14 +5746,14 @@
       "13": [
         "07:00",
         "12:45",
-        "14:00",
+        "15:00",
         "15:55",
         "19:30"
       ],
       "14": [
         "07:00",
         "12:45",
-        "15:00",
+        "14:00",
         "15:55",
         "19:30"
       ],
@@ -5793,14 +5795,14 @@
       "20": [
         "07:00",
         "12:45",
-        "14:00",
+        "15:00",
         "15:56",
         "19:30"
       ],
       "21": [
         "07:00",
         "12:45",
-        "15:00",
+        "14:00",
         "15:57",
         "19:30"
       ],
@@ -5842,14 +5844,14 @@
       "27": [
         "07:00",
         "12:45",
-        "14:00",
+        "15:00",
         "16:01",
         "19:30"
       ],
       "28": [
         "07:00",
         "12:45",
-        "15:00",
+        "14:00",
         "16:02",
         "19:30"
       ],

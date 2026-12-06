@@ -85,22 +85,6 @@
   "closed": null,
   "announcements": [
     {
-      "id": 308597,
-      "uuid": "8ea8777a-16ec-4d2b-a070-cdd161437dde",
-      "title": "Inspiration",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/8ea8777a-16ec-4d2b-a070-cdd161437dde/message/1f16901e-e294-67d4-bd79-0e9b53948399.jpg",
-      "video": null,
-      "startDate": null,
-      "endDate": null,
-      "updated": "2026-06-15 21:34",
-      "duration": 30,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "LANDSCAPE"
-    },
-    {
       "id": 340501,
       "uuid": "8ea8777a-16ec-4d2b-a070-cdd161437dde",
       "title": "Gaza appeal",
@@ -117,31 +101,15 @@
       "tvOrientation": "LANDSCAPE"
     },
     {
-      "id": 343920,
-      "uuid": "8ea8777a-16ec-4d2b-a070-cdd161437dde",
-      "title": "Hadith of the week",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/8ea8777a-16ec-4d2b-a070-cdd161437dde/message/1f1e9efd-1469-69e0-b0e5-06ffefd64c3d.jpg",
-      "video": null,
-      "startDate": null,
-      "endDate": null,
-      "updated": "2026-11-26 23:19",
-      "duration": 30,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "LANDSCAPE"
-    },
-    {
-      "id": 343921,
+      "id": 345645,
       "uuid": "8ea8777a-16ec-4d2b-a070-cdd161437dde",
       "title": "Ayah of the week",
       "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/8ea8777a-16ec-4d2b-a070-cdd161437dde/message/1f1e9efe-633d-6dae-a478-06ffefd64c3d.jpg",
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/8ea8777a-16ec-4d2b-a070-cdd161437dde/message/1f1ef8ae-ad02-68b8-be08-0a58a9feac02.jpg",
       "video": null,
       "startDate": null,
       "endDate": null,
-      "updated": "2026-11-26 23:19",
+      "updated": "2026-12-04 02:32",
       "duration": 30,
       "isMobile": true,
       "isDesktop": true,
@@ -149,15 +117,47 @@
       "tvOrientation": "LANDSCAPE"
     },
     {
-      "id": 343922,
+      "id": 345646,
       "uuid": "8ea8777a-16ec-4d2b-a070-cdd161437dde",
-      "title": "Dua of the week",
+      "title": "Hadith of the week",
       "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/8ea8777a-16ec-4d2b-a070-cdd161437dde/message/1f1e9f00-0529-6f4a-88cf-0a58a9feac02.jpg",
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/8ea8777a-16ec-4d2b-a070-cdd161437dde/message/1f1ef8af-a80c-6a60-83fc-06ffe351c4eb.jpg",
       "video": null,
       "startDate": null,
       "endDate": null,
-      "updated": "2026-11-26 23:20",
+      "updated": "2026-12-04 02:32",
+      "duration": 30,
+      "isMobile": true,
+      "isDesktop": true,
+      "isAnnouncementScreen": false,
+      "tvOrientation": "LANDSCAPE"
+    },
+    {
+      "id": 345647,
+      "uuid": "8ea8777a-16ec-4d2b-a070-cdd161437dde",
+      "title": "Dua of the week",
+      "content": null,
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/8ea8777a-16ec-4d2b-a070-cdd161437dde/message/1f1ef8b0-e216-6c78-9e5d-0affc55eb4e7.jpg",
+      "video": null,
+      "startDate": null,
+      "endDate": null,
+      "updated": "2026-12-04 02:33",
+      "duration": 30,
+      "isMobile": true,
+      "isDesktop": true,
+      "isAnnouncementScreen": false,
+      "tvOrientation": "LANDSCAPE"
+    },
+    {
+      "id": 346111,
+      "uuid": "8ea8777a-16ec-4d2b-a070-cdd161437dde",
+      "title": "Inspiration",
+      "content": null,
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/8ea8777a-16ec-4d2b-a070-cdd161437dde/message/1f1f0ce1-53c7-63d8-b203-0affc55eb4e7.jpg",
+      "video": null,
+      "startDate": null,
+      "endDate": null,
+      "updated": "2026-12-05 17:05",
       "duration": 30,
       "isMobile": true,
       "isDesktop": true,
@@ -167,7 +167,7 @@
   ],
   "events": [],
   "flash": {
-    "content": "Jummah Salah 1st: 12:45PM, 2nd: 1:30PM",
+    "content": "Jummah Salah 1st: 12:30PM, 2nd: 1:15PM",
     "uuid": "8ea8777a-16ec-4d2b-a070-cdd161437dde",
     "expire": 1792886400,
     "startDate": "2025-08-15",
@@ -185,13 +185,13 @@
   "imsakNbMinBeforeFajr": 5,
   "hijriAdjustment": 0,
   "times": [
-    "06:07",
-    "12:11",
-    "14:03",
-    "15:58",
-    "18:08"
+    "06:15",
+    "12:13",
+    "13:58",
+    "15:53",
+    "18:05"
   ],
-  "shuruq": "08:14",
+  "shuruq": "08:24",
   "calendar": [
     {
       "1": [
@@ -5509,7 +5509,7 @@
       "30": [
         "07:00",
         "13:15",
-        "14:10",
+        "14:05",
         "15:57",
         "20:00"
       ]
@@ -5518,42 +5518,42 @@
       "1": [
         "07:00",
         "13:15",
-        "14:01",
+        "14:05",
         "15:56",
         "20:00"
       ],
       "2": [
         "07:00",
         "13:15",
-        "14:00",
+        "14:05",
         "15:55",
         "20:00"
       ],
       "3": [
         "07:00",
         "13:15",
-        "14:00",
+        "14:05",
         "15:54",
         "20:00"
       ],
       "4": [
         "07:00",
-        "13:15",
-        "14:00",
+        "13:30",
+        "14:05",
         "15:54",
         "20:00"
       ],
       "5": [
         "07:00",
-        "13:30",
-        "14:00",
+        "13:15",
+        "14:05",
         "15:53",
-        "20:00"
+        "19:00"
       ],
       "6": [
         "07:00",
         "13:15",
-        "14:00",
+        "14:05",
         "15:52",
         "19:00"
       ],
@@ -5562,7 +5562,7 @@
         "13:15",
         "14:00",
         "15:52",
-        "19:00"
+        "20:00"
       ],
       "8": [
         "07:00",
@@ -5587,17 +5587,17 @@
       ],
       "11": [
         "07:00",
-        "13:15",
+        "13:30",
         "14:00",
         "15:50",
         "20:00"
       ],
       "12": [
         "07:00",
-        "13:30",
+        "13:15",
         "14:00",
         "15:50",
-        "20:00"
+        "19:00"
       ],
       "13": [
         "07:00",
@@ -5611,7 +5611,7 @@
         "13:15",
         "14:00",
         "15:50",
-        "19:00"
+        "20:00"
       ],
       "15": [
         "07:00",
@@ -5636,17 +5636,17 @@
       ],
       "18": [
         "07:00",
-        "13:15",
+        "13:30",
         "14:00",
         "15:50",
         "20:00"
       ],
       "19": [
         "07:00",
-        "13:30",
+        "13:15",
         "14:00",
         "15:50",
-        "20:00"
+        "19:00"
       ],
       "20": [
         "07:00",
@@ -5660,7 +5660,7 @@
         "13:15",
         "14:00",
         "15:52",
-        "19:00"
+        "20:00"
       ],
       "22": [
         "07:00",
@@ -5685,17 +5685,17 @@
       ],
       "25": [
         "07:00",
-        "13:15",
+        "13:30",
         "14:00",
         "15:54",
         "20:00"
       ],
       "26": [
         "07:00",
-        "13:30",
+        "13:15",
         "14:01",
         "15:55",
-        "20:00"
+        "19:00"
       ],
       "27": [
         "07:00",
@@ -5707,9 +5707,9 @@
       "28": [
         "07:00",
         "13:15",
-        "14:02",
+        "14:10",
         "15:57",
-        "19:00"
+        "20:00"
       ],
       "29": [
         "07:00",

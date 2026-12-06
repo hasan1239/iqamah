@@ -13,7 +13,7 @@
     "14"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": false,
   "duaAfterPrayerEnabled": false,
   "adhanVoice": "hayya-ala-assalat",
@@ -50,8 +50,10 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "backgroundUrl": "https://cdn.mawaqit.net/images/backend/background/1.jpg",
   "type": "MOSQUE",
   "partner": true,
@@ -106,8 +108,8 @@
       "image": "https://cdn.mawaqit.net/images/backend/mosque/45238082-c95f-4d4d-9846-d59d8452cd74/message/1f1e411e-86ef-607e-bd67-0a58a9feac02.jpg",
       "video": null,
       "startDate": "2026-11-19 12:11",
-      "endDate": "2026-11-29 23:12",
-      "updated": "2026-11-19 12:12",
+      "endDate": "2027-02-06 23:12",
+      "updated": "2026-12-03 19:29",
       "duration": 60,
       "isMobile": true,
       "isDesktop": true,
@@ -128,6 +130,22 @@
       "isMobile": true,
       "isDesktop": true,
       "isAnnouncementScreen": true,
+      "tvOrientation": "PORTRAIT"
+    },
+    {
+      "id": 345564,
+      "uuid": "45238082-c95f-4d4d-9846-d59d8452cd74",
+      "title": "Lecture Sunday 6th December",
+      "content": null,
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/45238082-c95f-4d4d-9846-d59d8452cd74/message/1f1ef4f9-fb4a-695c-bc70-0affc55eb4e7.jpg",
+      "video": null,
+      "startDate": "2026-12-03 19:28",
+      "endDate": "2026-12-07 01:28",
+      "updated": "2026-12-03 19:29",
+      "duration": 30,
+      "isMobile": true,
+      "isDesktop": true,
+      "isAnnouncementScreen": false,
       "tvOrientation": "PORTRAIT"
     }
   ],
@@ -140,8 +158,8 @@
       "image": "https://cdn.mawaqit.net/images/backend/mosque/45238082-c95f-4d4d-9846-d59d8452cd74/message/1f1e411e-86ef-607e-bd67-0a58a9feac02.jpg",
       "video": null,
       "startDate": "2026-11-19 12:11",
-      "endDate": "2026-11-29 23:12",
-      "updated": "2026-11-19 12:12",
+      "endDate": "2027-02-06 23:12",
+      "updated": "2026-12-03 19:29",
       "duration": 60,
       "isMobile": true,
       "isDesktop": true,
@@ -162,6 +180,22 @@
       "isMobile": true,
       "isDesktop": true,
       "isAnnouncementScreen": true,
+      "tvOrientation": "PORTRAIT"
+    },
+    {
+      "id": 345564,
+      "uuid": "45238082-c95f-4d4d-9846-d59d8452cd74",
+      "title": "Lecture Sunday 6th December",
+      "content": null,
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/45238082-c95f-4d4d-9846-d59d8452cd74/message/1f1ef4f9-fb4a-695c-bc70-0affc55eb4e7.jpg",
+      "video": null,
+      "startDate": "2026-12-03 19:28",
+      "endDate": "2026-12-07 01:28",
+      "updated": "2026-12-03 19:29",
+      "duration": 30,
+      "isMobile": true,
+      "isDesktop": true,
+      "isAnnouncementScreen": false,
       "tvOrientation": "PORTRAIT"
     }
   ],
@@ -184,13 +218,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:05",
+    "06:15",
     "12:30",
     "14:05",
-    "16:15",
+    "16:10",
     "18:20"
   ],
-  "shuruq": "07:47",
+  "shuruq": "07:57",
   "calendar": [
     {
       "1": [

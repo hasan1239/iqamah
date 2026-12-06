@@ -13,7 +13,7 @@
     "9"
   ],
   "hijriDateEnabled": true,
-  "hijriDateForceTo30": false,
+  "hijriDateOption": "auto",
   "duaAfterAzanEnabled": true,
   "duaAfterPrayerEnabled": true,
   "adhanVoice": null,
@@ -26,7 +26,7 @@
   ],
   "iqamaBipSound": null,
   "iqamaBip": false,
-  "iqamaFullScreenCountdown": true,
+  "iqamaFullScreenCountdown": false,
   "blackScreenWhenPraying": true,
   "alwaysDisplayHhMmFormat": false,
   "iqamaDisplayTime": 15,
@@ -50,15 +50,17 @@
   "displayingSabahImsak": false,
   "sabahImsakStartDate": null,
   "sabahImsakEndDate": null,
+  "hijriDateForceTo30": false,
   "customAthan": null,
   "customAthanDuration": null,
+  "hijriDateCalendar": {},
   "backgroundUrl": "https://cdn.mawaqit.net/images/backend/background/19.jpg",
   "type": "MOSQUE",
   "partner": true,
   "name": "Masjid AbuBakr",
   "label": "Masjid AbuBakr",
   "streamUrl": null,
-  "paymentWebsite": "https://hibabox.com/grangetown-muslim-cultural-centre:",
+  "paymentWebsite": "https://hibabox.com/grangetown-muslim-cultural-centre",
   "countryCode": "GB",
   "timezone": "Europe/London",
   "site": null,
@@ -126,13 +128,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:49",
-    "12:02",
-    "14:40",
-    "16:30",
-    "18:00"
+    "06:20",
+    "12:08",
+    "14:20",
+    "16:09",
+    "17:44"
   ],
-  "shuruq": "07:27",
+  "shuruq": "08:00",
   "calendar": [
     {
       "1": [

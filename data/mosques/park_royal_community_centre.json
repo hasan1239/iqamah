@@ -25,11 +25,11 @@
   },
   "quality": {
     "status": "needs_review",
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-06",
     "row_count": 365,
     "warnings": [
       "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-      "Fajr jamaat is at or after sunrise on 211 days (2026-03-14 to 2026-10-10). Indicates a data error — Fajr jamaat must always be before sunrise.",
+      "Fajr jamaat is at or after sunrise on 227 days (2026-03-07 to 2026-10-19). Indicates a data error — Fajr jamaat must always be before sunrise.",
       "Sunrise/Maghrib UNSAFE: typically +717 min from the sun on 2 upcoming days (2026-12-08 to 2026-12-15)."
     ],
     "issues": [
@@ -42,10 +42,17 @@
       {
         "type": "fajr_after_sunrise",
         "severity": "high",
-        "count": 211,
-        "first_date": "2026-03-14",
-        "last_date": "2026-10-10",
+        "count": 227,
+        "first_date": "2026-03-07",
+        "last_date": "2026-10-19",
         "affected_dates": [
+          "2026-03-07",
+          "2026-03-08",
+          "2026-03-09",
+          "2026-03-10",
+          "2026-03-11",
+          "2026-03-12",
+          "2026-03-13",
           "2026-03-14",
           "2026-03-15",
           "2026-03-16",
@@ -256,14 +263,23 @@
           "2026-10-07",
           "2026-10-08",
           "2026-10-09",
-          "2026-10-10"
+          "2026-10-10",
+          "2026-10-11",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-17",
+          "2026-10-18",
+          "2026-10-19"
         ],
         "action_taken": "none",
         "fix": "Investigate — likely a Mawaqit data bug for this masjid"
       },
       {
         "type": "sun_times_unsafe",
-        "severity": "medium",
+        "severity": "high",
         "count": 2,
         "first_date": "2026-12-08",
         "last_date": "2026-12-15",
@@ -276,7 +292,7 @@
           -49,
           717
         ],
-        "action_taken": "none (per-day notice on the masjid page)",
+        "action_taken": "none",
         "fix": "Sunrise/Maghrib are typically +717 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
       }
     ]

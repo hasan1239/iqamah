@@ -131,6 +131,22 @@
       "isDesktop": true,
       "isAnnouncementScreen": false,
       "tvOrientation": "PORTRAIT"
+    },
+    {
+      "id": 345131,
+      "uuid": "33c97ff3-0337-410d-8c4b-1f8792046015",
+      "title": "SBCM",
+      "content": null,
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/33c97ff3-0337-410d-8c4b-1f8792046015/message/1f1edd39-e3d1-67b2-80ed-0a58a9feac02.jpg",
+      "video": null,
+      "startDate": null,
+      "endDate": null,
+      "updated": "2026-12-01 22:07",
+      "duration": 30,
+      "isMobile": true,
+      "isDesktop": true,
+      "isAnnouncementScreen": false,
+      "tvOrientation": "PORTRAIT"
     }
   ],
   "events": [],
@@ -144,13 +160,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:23",
-    "12:00",
-    "14:13",
-    "16:03",
-    "17:33"
+    "06:28",
+    "12:01",
+    "14:10",
+    "16:00",
+    "17:31"
   ],
-  "shuruq": "07:49",
+  "shuruq": "07:55",
   "calendar": [
     {
       "1": [

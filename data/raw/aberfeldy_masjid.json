@@ -118,11 +118,11 @@
   ],
   "events": [],
   "flash": {
-    "content": ":::: Last week, you donated £1,324.48 to the Masjid. If you’re a UK taxpayer, Gift Aid adds 25% at no cost. Press YES on the terminal & register once جزاك اللهُ خيراً",
+    "content": ":::: Last week, you donated £1,315.00 to the Masjid. If you're a UK taxpayer, register for Gift Aid on the terminal if you haven't already. Add 25% to your donation at no extra cost. جزاك اللهُ خيراً",
     "uuid": "4a5c4e68-c484-418a-b85f-78205baf30e8",
-    "expire": 1796169600,
-    "startDate": "2026-11-27",
-    "endDate": "2026-12-02",
+    "expire": 1796774400,
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-09",
     "color": "#66FF5F",
     "orientation": "ltr"
   },
@@ -136,13 +136,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "05:53",
-    "11:53",
-    "13:39",
-    "16:01",
-    "17:37"
+    "06:03",
+    "11:56",
+    "13:36",
+    "15:57",
+    "17:34"
   ],
-  "shuruq": "07:35",
+  "shuruq": "07:45",
   "calendar": [
     {
       "1": [
