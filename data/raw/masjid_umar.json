@@ -163,6 +163,22 @@
       "isDesktop": true,
       "isAnnouncementScreen": false,
       "tvOrientation": "PORTRAIT"
+    },
+    {
+      "id": 346855,
+      "uuid": "6d2ac9b8-dd3b-4288-94ce-127c8d1c0a66",
+      "title": "Winter food bank",
+      "content": null,
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/6d2ac9b8-dd3b-4288-94ce-127c8d1c0a66/message/1f1f3d08-5718-642c-b411-0a58a9feac02.jpeg",
+      "video": null,
+      "startDate": null,
+      "endDate": null,
+      "updated": "2026-12-09 13:00",
+      "duration": 30,
+      "isMobile": true,
+      "isDesktop": true,
+      "isAnnouncementScreen": false,
+      "tvOrientation": "PORTRAIT"
     }
   ],
   "events": [],
@@ -176,13 +192,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:14",
-    "12:06",
-    "14:22",
-    "16:11",
-    "17:45"
+    "06:25",
+    "12:10",
+    "14:18",
+    "16:07",
+    "17:43"
   ],
-  "shuruq": "07:54",
+  "shuruq": "08:06",
   "calendar": [
     {
       "1": [

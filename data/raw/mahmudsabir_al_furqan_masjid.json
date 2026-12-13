@@ -198,7 +198,7 @@
   ],
   "events": [],
   "flash": {
-    "content": "Dhuhr Salah arrangements from tomorrow. During school term: At the Old Boys College. Weekends and school holidays: At the Masjid. Time: 1:00 pm Sisters are welcome to attend all congregational prayers",
+    "content": "Dhuhr Salah on Mon-Thurs when school is open will take place at the Old Boys College at 1pm. For both Brothers & Sisters.",
     "uuid": "c2f433e9-720b-47da-a3c8-7573dec66b82",
     "expire": null,
     "startDate": null,
@@ -216,13 +216,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:12",
-    "12:00",
-    "14:11",
-    "15:58",
-    "17:37"
+    "06:21",
+    "12:04",
+    "14:08",
+    "15:54",
+    "17:34"
   ],
-  "shuruq": "07:52",
+  "shuruq": "08:03",
   "calendar": [
     {
       "1": [
@@ -5589,49 +5589,49 @@
         "19:30"
       ],
       "7": [
-        "06:50",
+        "06:45",
         "13:00",
         "14:30",
         "15:57",
         "19:30"
       ],
       "8": [
-        "06:50",
+        "06:45",
         "13:00",
         "14:30",
         "15:57",
         "19:30"
       ],
       "9": [
-        "06:50",
+        "06:45",
         "13:00",
         "14:30",
         "15:56",
         "19:30"
       ],
       "10": [
-        "06:50",
+        "06:45",
         "13:00",
         "14:30",
         "15:56",
         "19:30"
       ],
       "11": [
-        "06:50",
+        "06:45",
         "12:35",
         "14:30",
         "15:56",
         "19:30"
       ],
       "12": [
-        "06:50",
+        "06:45",
         "13:00",
         "14:30",
         "15:56",
         "19:30"
       ],
       "13": [
-        "06:50",
+        "06:45",
         "13:00",
         "14:30",
         "15:56",

@@ -117,22 +117,6 @@
       "tvOrientation": "LANDSCAPE"
     },
     {
-      "id": 333953,
-      "uuid": "0b1f9876-fc81-4be9-9d08-ca714bfe7ca3",
-      "title": "Monthly program",
-      "content": null,
-      "image": "https://cdn.mawaqit.net/images/backend/mosque/0b1f9876-fc81-4be9-9d08-ca714bfe7ca3/message/1f1d153a-eb14-6cfe-9cf2-0effc76b40f5.jpeg",
-      "video": null,
-      "startDate": null,
-      "endDate": null,
-      "updated": "2026-10-26 15:41",
-      "duration": 179,
-      "isMobile": true,
-      "isDesktop": true,
-      "isAnnouncementScreen": false,
-      "tvOrientation": "PORTRAIT"
-    },
-    {
       "id": 337883,
       "uuid": "0b1f9876-fc81-4be9-9d08-ca714bfe7ca3",
       "title": "Jumah timing",
@@ -141,8 +125,8 @@
       "video": null,
       "startDate": null,
       "endDate": null,
-      "updated": "2026-10-30 13:40",
-      "duration": 179,
+      "updated": "2026-12-08 23:09",
+      "duration": 60,
       "isMobile": true,
       "isDesktop": true,
       "isAnnouncementScreen": true,
@@ -159,6 +143,22 @@
       "endDate": null,
       "updated": "2026-11-13 11:51",
       "duration": 30,
+      "isMobile": true,
+      "isDesktop": true,
+      "isAnnouncementScreen": false,
+      "tvOrientation": "PORTRAIT"
+    },
+    {
+      "id": 346771,
+      "uuid": "0b1f9876-fc81-4be9-9d08-ca714bfe7ca3",
+      "title": "Programme",
+      "content": null,
+      "image": "https://cdn.mawaqit.net/images/backend/mosque/0b1f9876-fc81-4be9-9d08-ca714bfe7ca3/message/1f1f35c5-3db8-6ba2-9c44-0a58a9feac02.png",
+      "video": null,
+      "startDate": null,
+      "endDate": null,
+      "updated": "2026-12-08 23:08",
+      "duration": 160,
       "isMobile": true,
       "isDesktop": true,
       "isAnnouncementScreen": false,
@@ -185,13 +185,13 @@
   "imsakNbMinBeforeFajr": 0,
   "hijriAdjustment": 0,
   "times": [
-    "06:12",
-    "11:59",
-    "14:03",
-    "15:54",
-    "17:32"
+    "06:18",
+    "12:02",
+    "14:01",
+    "15:51",
+    "17:30"
   ],
-  "shuruq": "07:57",
+  "shuruq": "08:03",
   "calendar": [
     {
       "1": [
