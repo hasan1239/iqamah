@@ -5310,7 +5310,7 @@
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically +16 min from the sun on 12 upcoming days (2026-12-20 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +16 min from the sun on 11 upcoming days (2026-12-21 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -5322,12 +5322,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 12,
-          "first_date": "2026-12-20",
+          "count": 11,
+          "first_date": "2026-12-21",
           "last_date": "2026-12-31",
           "typical_offset_min": 16,
           "affected_dates": [
-            "2026-12-20",
             "2026-12-21",
             "2026-12-22",
             "2026-12-23",
@@ -5341,7 +5340,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            16,
             16,
             16,
             16,
@@ -7429,7 +7427,7 @@
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically +55 min from the sun on 12 upcoming days (2026-12-20 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +55 min from the sun on 11 upcoming days (2026-12-21 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -7441,12 +7439,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 12,
-          "first_date": "2026-12-20",
+          "count": 11,
+          "first_date": "2026-12-21",
           "last_date": "2026-12-31",
           "typical_offset_min": 55,
           "affected_dates": [
-            "2026-12-20",
             "2026-12-21",
             "2026-12-22",
             "2026-12-23",
@@ -7460,7 +7457,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            55,
             56,
             55,
             56,
@@ -7656,8 +7652,8 @@
     "suppress_times": [],
     "quality": {
       "status": "ok",
-      "checked_at": "2026-12-20",
-      "row_count": 96,
+      "checked_at": "2026-12-21",
+      "row_count": 97,
       "warnings": [],
       "issues": []
     },
@@ -12572,7 +12568,7 @@
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
         "Fajr jamaat is at or after sunrise on 54 days (2026-05-22 to 2026-07-14). Indicates a data error — Fajr jamaat must always be before sunrise.",
-        "Sunrise/Maghrib UNSAFE: typically +236 min from the sun on 12 upcoming days (2026-12-20 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +235 min from the sun on 11 upcoming days (2026-12-21 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -12650,12 +12646,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 12,
-          "first_date": "2026-12-20",
+          "count": 11,
+          "first_date": "2026-12-21",
           "last_date": "2026-12-31",
-          "typical_offset_min": 236,
+          "typical_offset_min": 235,
           "affected_dates": [
-            "2026-12-20",
             "2026-12-21",
             "2026-12-22",
             "2026-12-23",
@@ -12669,7 +12664,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            239,
             238,
             238,
             237,
@@ -12683,7 +12677,7 @@
             231
           ],
           "action_taken": "none",
-          "fix": "Sunrise/Maghrib are typically +236 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
+          "fix": "Sunrise/Maghrib are typically +235 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
         }
       ]
     },
@@ -15148,7 +15142,7 @@
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically +149 min from the sun on 12 upcoming days (2026-12-20 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +149 min from the sun on 11 upcoming days (2026-12-21 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -15160,12 +15154,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 12,
-          "first_date": "2026-12-20",
+          "count": 11,
+          "first_date": "2026-12-21",
           "last_date": "2026-12-31",
           "typical_offset_min": 149,
           "affected_dates": [
-            "2026-12-20",
             "2026-12-21",
             "2026-12-22",
             "2026-12-23",
@@ -15179,7 +15172,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            142,
             144,
             145,
             146,
