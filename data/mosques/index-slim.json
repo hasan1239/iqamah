@@ -126,7 +126,7 @@
     "latitude": 52.4554274,
     "longitude": -1.8899398,
     "quality": {
-      "status": "warnings"
+      "status": "needs_review"
     },
     "provider": {
       "type": "mawaqit"
