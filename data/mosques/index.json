@@ -70,7 +70,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "My-Masjid has no Suhoor field — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end a few minutes earlier.",
@@ -130,7 +130,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -825,7 +825,7 @@
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically -718 min from the sun on 2 upcoming days (2026-12-26 to 2026-12-27)."
+        "Sunrise/Maghrib UNSAFE: typically -718 min from the sun on 1 upcoming days (2026-12-27 to 2026-12-27)."
       ],
       "issues": [
         {
@@ -837,16 +837,14 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 2,
-          "first_date": "2026-12-26",
+          "count": 1,
+          "first_date": "2026-12-27",
           "last_date": "2026-12-27",
           "typical_offset_min": -718,
           "affected_dates": [
-            "2026-12-26",
             "2026-12-27"
           ],
           "affected_offsets": [
-            -718,
             -718
           ],
           "action_taken": "none",
@@ -883,7 +881,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -926,7 +924,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1260,7 +1258,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1305,7 +1303,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1348,7 +1346,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -1845,7 +1843,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -2276,7 +2274,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 75 days (2026-05-17 to 2026-07-31). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -2558,7 +2556,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -2652,7 +2650,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "My-Masjid has no Suhoor field — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end a few minutes earlier."
@@ -3096,7 +3094,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 72 days (2026-05-17 to 2026-07-31). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -3614,7 +3612,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -3700,7 +3698,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -4079,7 +4077,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -4298,7 +4296,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -4384,7 +4382,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -4857,7 +4855,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -5304,11 +5302,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically +16 min from the sun on 6 upcoming days (2026-12-26 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +16 min from the sun on 5 upcoming days (2026-12-27 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -5320,12 +5318,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 6,
-          "first_date": "2026-12-26",
+          "count": 5,
+          "first_date": "2026-12-27",
           "last_date": "2026-12-31",
           "typical_offset_min": 16,
           "affected_dates": [
-            "2026-12-26",
             "2026-12-27",
             "2026-12-28",
             "2026-12-29",
@@ -5333,7 +5330,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            16,
             16,
             16,
             16,
@@ -5839,7 +5835,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -5908,7 +5904,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -6213,7 +6209,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6425,7 +6421,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6468,7 +6464,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6511,7 +6507,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 74 days (2026-05-18 to 2026-07-31). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -6640,7 +6636,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6683,7 +6679,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6726,7 +6722,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6769,7 +6765,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -6910,7 +6906,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -6969,7 +6965,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7012,7 +7008,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7055,7 +7051,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7368,7 +7364,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7411,11 +7407,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically +55 min from the sun on 6 upcoming days (2026-12-26 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +55 min from the sun on 5 upcoming days (2026-12-27 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -7427,12 +7423,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 6,
-          "first_date": "2026-12-26",
+          "count": 5,
+          "first_date": "2026-12-27",
           "last_date": "2026-12-31",
           "typical_offset_min": 55,
           "affected_dates": [
-            "2026-12-26",
             "2026-12-27",
             "2026-12-28",
             "2026-12-29",
@@ -7440,7 +7435,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            56,
             55,
             55,
             55,
@@ -7481,7 +7475,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7586,7 +7580,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -7630,7 +7624,7 @@
     "suppress_times": [],
     "quality": {
       "status": "ok",
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "row_count": 103,
       "warnings": [],
       "issues": []
@@ -8289,7 +8283,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8332,7 +8326,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8375,7 +8369,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8418,7 +8412,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -8481,7 +8475,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8524,7 +8518,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -8900,7 +8894,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8943,7 +8937,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -8986,7 +8980,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -9067,7 +9061,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -9264,7 +9258,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -9616,7 +9610,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -9659,7 +9653,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -9797,7 +9791,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -10308,7 +10302,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -11529,7 +11523,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -11590,7 +11584,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -11920,7 +11914,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -11998,7 +11992,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "Isha clamped to Maghrib on 74 days (2026-06-01 to 2026-08-13). Verify whether the masjid genuinely combines Isha with Maghrib in summer, or has a fixed Isha time that needs to be set manually.",
@@ -12410,7 +12404,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12496,7 +12490,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12541,12 +12535,12 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
         "Fajr jamaat is at or after sunrise on 54 days (2026-05-22 to 2026-07-14). Indicates a data error — Fajr jamaat must always be before sunrise.",
-        "Sunrise/Maghrib UNSAFE: typically +234 min from the sun on 6 upcoming days (2026-12-26 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +233 min from the sun on 5 upcoming days (2026-12-27 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -12624,12 +12618,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 6,
-          "first_date": "2026-12-26",
+          "count": 5,
+          "first_date": "2026-12-27",
           "last_date": "2026-12-31",
-          "typical_offset_min": 234,
+          "typical_offset_min": 233,
           "affected_dates": [
-            "2026-12-26",
             "2026-12-27",
             "2026-12-28",
             "2026-12-29",
@@ -12638,14 +12631,13 @@
           ],
           "affected_offsets": [
             235,
-            235,
             234,
             233,
             232,
             231
           ],
           "action_taken": "none",
-          "fix": "Sunrise/Maghrib are typically +234 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
+          "fix": "Sunrise/Maghrib are typically +233 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
         }
       ]
     },
@@ -12680,7 +12672,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12742,7 +12734,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12785,7 +12777,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -12828,7 +12820,7 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -13231,7 +13223,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -13556,7 +13548,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -13626,7 +13618,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -13669,7 +13661,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -13826,7 +13818,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -13869,7 +13861,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -14044,7 +14036,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -14087,7 +14079,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -14130,7 +14122,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -14173,7 +14165,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -14216,7 +14208,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -14302,7 +14294,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -14345,7 +14337,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -14431,7 +14423,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
@@ -14799,7 +14791,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
@@ -15106,11 +15098,11 @@
     },
     "quality": {
       "status": "needs_review",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-        "Sunrise/Maghrib UNSAFE: typically +152 min from the sun on 6 upcoming days (2026-12-26 to 2026-12-31)."
+        "Sunrise/Maghrib UNSAFE: typically +152 min from the sun on 5 upcoming days (2026-12-27 to 2026-12-31)."
       ],
       "issues": [
         {
@@ -15122,12 +15114,11 @@
         {
           "type": "sun_times_unsafe",
           "severity": "high",
-          "count": 6,
-          "first_date": "2026-12-26",
+          "count": 5,
+          "first_date": "2026-12-27",
           "last_date": "2026-12-31",
           "typical_offset_min": 152,
           "affected_dates": [
-            "2026-12-26",
             "2026-12-27",
             "2026-12-28",
             "2026-12-29",
@@ -15135,7 +15126,6 @@
             "2026-12-31"
           ],
           "affected_offsets": [
-            149,
             150,
             151,
             152,
@@ -15235,7 +15225,7 @@
     },
     "quality": {
       "status": "warnings",
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-27",
       "row_count": 365,
       "warnings": [
         "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier."
