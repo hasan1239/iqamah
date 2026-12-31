@@ -29,7 +29,8 @@
     "row_count": 365,
     "warnings": [
       "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-      "Fajr jamaat is at or after sunrise on 228 days (2026-03-06 to 2026-10-19). Indicates a data error — Fajr jamaat must always be before sunrise."
+      "Fajr jamaat is at or after sunrise on 228 days (2026-03-06 to 2026-10-19). Indicates a data error — Fajr jamaat must always be before sunrise.",
+      "Sunrise/Maghrib UNSAFE: typically +57 min from the sun on 1 upcoming days (2027-01-14 to 2027-01-14)."
     ],
     "issues": [
       {
@@ -276,6 +277,22 @@
         ],
         "action_taken": "none",
         "fix": "Investigate — likely a Mawaqit data bug for this masjid"
+      },
+      {
+        "type": "sun_times_unsafe",
+        "severity": "medium",
+        "count": 1,
+        "first_date": "2027-01-14",
+        "last_date": "2027-01-14",
+        "typical_offset_min": 57,
+        "affected_dates": [
+          "2027-01-14"
+        ],
+        "affected_offsets": [
+          57
+        ],
+        "action_taken": "none (per-day notice on the masjid page)",
+        "fix": "Sunrise/Maghrib are typically +57 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
       }
     ]
   },
