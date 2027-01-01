@@ -1,17 +1,26 @@
 {
   "display_name": "Masjid Al Falaah",
   "slug": "falaah",
-  "address": "32 Trinity Road, Handsworth, Birmingham, B6 6AL",
+  "address": "1-8 The Broadway, Perry Barr, Birmingham, B20 3EA",
   "lat": 52.5084,
   "lon": -1.8997,
-  "phone": "0121 630 1325",
+  "phone": "07812372352",
   "csv": "falaah.csv",
-  "notes": "Zuhr Jamaat 12:40pm. Jumu'ah at 12:30pm & 1:40pm. Eid Salaah 7:30am & 9:00am. Last ten nights Qiyam-ul-Layl at midnight. Fidya/Kaffarah \u00a31.50 per fast. Pay Fitrana by 25th Ramadan. 100% of all Zakat funds will be distributed to the needy. Bank: Lloyds Bank, S/C: 30-93-09, A/C: 01195888. Taraweeh recitation of Surah/Ayah listed per night. Pay Your Zakat.",
-  "month": "February-March 2026",
-  "islamic_month": "Ramadan 1447",
-  "jummah_times": "12:30pm & 1:40pm",
+  "notes": "Zohr Jama'at is 1:00PM daily (shown in header as 'ZOHR 1.00PM'). Jumuah is 1:15PM on Fridays. SAT & SUN Esha Salaah Times Will Vary. Jamaat times are subject to change, please refer to Masjid notice board for changes. Jumuah Bayaan starts half an hour before Khutbah. On Sunday after Zuhr salah Dars-e-Quran will take place in Urdu. The 'Sunset' column in Beginning Times is the astronomical sunset; the Magrib column under Jama'at Times contains the Maghrib/sunset start time used as maghrib_iftari.",
+  "month": "January 2027",
+  "islamic_month": "Rajab - Sha'ban 1448 AH",
+  "jummah_times": "Jumuah 1:15PM",
   "eid_salah": "7:30am & 9:00am",
-  "sadaqatul_fitr": "\u00a36 per person (min)",
+  "sadaqatul_fitr": "£6 per person (min)",
   "is_stale": false,
-  "source_image": "sources/falaah.jpg"
+  "source_image": "sources/falaah.jpg",
+  "radio_frequency": "454 7000",
+  "pending_update": true,
+  "provider": {
+    "type": "image",
+    "ref": {
+      "source_image": "sources/falaah.jpg"
+    },
+    "source_url": "/data/sources/falaah.jpg"
+  }
 }
