@@ -30,7 +30,7 @@
     "warnings": [
       "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
       "Fajr jamaat is at or after sunrise on 61 days (2026-06-01 to 2026-07-31). Indicates a data error — Fajr jamaat must always be before sunrise.",
-      "Sunrise/Maghrib UNSAFE: typically +16 min from the sun on 49 upcoming days (2027-01-01 to 2027-02-18)."
+      "Sunrise/Maghrib UNSAFE: typically +16 min from the sun on 48 upcoming days (2027-01-02 to 2027-02-18)."
     ],
     "issues": [
       {
@@ -115,12 +115,11 @@
       {
         "type": "sun_times_unsafe",
         "severity": "high",
-        "count": 49,
-        "first_date": "2027-01-01",
+        "count": 48,
+        "first_date": "2027-01-02",
         "last_date": "2027-02-18",
         "typical_offset_min": 16,
         "affected_dates": [
-          "2027-01-01",
           "2027-01-02",
           "2027-01-03",
           "2027-01-04",
@@ -171,7 +170,6 @@
           "2027-02-18"
         ],
         "affected_offsets": [
-          16,
           17,
           17,
           16,

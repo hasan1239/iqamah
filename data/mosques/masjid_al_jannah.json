@@ -30,7 +30,7 @@
     "warnings": [
       "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
       "Fajr jamaat is at or after sunrise on 23 days (2026-01-01 to 2026-02-12). Indicates a data error — Fajr jamaat must always be before sunrise.",
-      "Sunrise/Maghrib UNSAFE: typically -197 min from the sun on 24 upcoming days (2027-01-01 to 2027-02-12)."
+      "Sunrise/Maghrib UNSAFE: typically -206 min from the sun on 23 upcoming days (2027-01-02 to 2027-02-12)."
     ],
     "issues": [
       {
@@ -77,12 +77,11 @@
       {
         "type": "sun_times_unsafe",
         "severity": "high",
-        "count": 24,
-        "first_date": "2027-01-01",
+        "count": 23,
+        "first_date": "2027-01-02",
         "last_date": "2027-02-12",
-        "typical_offset_min": -197,
+        "typical_offset_min": -206,
         "affected_dates": [
-          "2027-01-01",
           "2027-01-02",
           "2027-01-03",
           "2027-01-04",
@@ -108,7 +107,6 @@
           "2027-02-12"
         ],
         "affected_offsets": [
-          -184,
           -185,
           -186,
           -157,
@@ -134,7 +132,7 @@
           -251
         ],
         "action_taken": "none",
-        "fix": "Sunrise/Maghrib are typically -197 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
+        "fix": "Sunrise/Maghrib are typically -206 min from the sun at this location, in a direction that could make users pray at the wrong time. Likely a clock-change or location error in the source. Check the masjid's source page, or acknowledge if our config's location is wrong."
       }
     ]
   },

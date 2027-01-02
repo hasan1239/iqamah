@@ -29,7 +29,7 @@
     "row_count": 365,
     "warnings": [
       "imsakNbMinBeforeFajr is 0 — sehri_ends equals fajr_start year-round. During Ramadan, users may expect Suhoor to end ~10 minutes earlier.",
-      "Sunrise/Maghrib UNSAFE: typically +301 min from the sun on 30 upcoming days (2027-01-01 to 2027-01-30)."
+      "Sunrise/Maghrib UNSAFE: typically +301 min from the sun on 29 upcoming days (2027-01-02 to 2027-01-30)."
     ],
     "issues": [
       {
@@ -41,12 +41,11 @@
       {
         "type": "sun_times_unsafe",
         "severity": "high",
-        "count": 30,
-        "first_date": "2027-01-01",
+        "count": 29,
+        "first_date": "2027-01-02",
         "last_date": "2027-01-30",
         "typical_offset_min": 301,
         "affected_dates": [
-          "2027-01-01",
           "2027-01-02",
           "2027-01-03",
           "2027-01-04",
@@ -78,7 +77,6 @@
           "2027-01-30"
         ],
         "affected_offsets": [
-          293,
           293,
           293,
           294,
